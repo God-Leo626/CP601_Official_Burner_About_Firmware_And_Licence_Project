@@ -1,0 +1,16 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+D:\keil_project\26.cp601_burn_tool\project\keil_pro\CP601_burn_license.uvproj
+Project File Date:  10/11/2022
+
+<h2>Output:</h2>
+Build target 'CP601_burn_license'
+compiling main.c...
+linking...
+Program Size: Code=41260 RO-data=3952 RW-data=360 ZI-data=36520  
+FromELF: creating hex file...
+After Build - User command #1: fromelf --bin -o "..\release\CP601_burn_license.bin" "..\release\CP601_burn_license.axf"
+"..\release\CP601_burn_license.axf" - 0 Errors, 0 Warning(s).

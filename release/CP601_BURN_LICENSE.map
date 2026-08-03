@@ -1,0 +1,2016 @@
+ARM Linker, 5.03 [Build 76] [MDK-ARM Standard]
+
+==============================================================================
+
+Section Cross References
+
+    init.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    init.o(.text) refers to timer_drv.o(.text) for us_nop_delay
+    init.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB1PeriphClockCmd
+    init.o(.text) refers to inside_flash_drv.o(.text) for inside_extern_flash_erase
+    init.o(.text) refers to system_stm32f10x.o(.text) for SystemInit
+    init.o(.text) refers to gpio_drv.o(.text) for gpio_extern_system_driver_init
+    init.o(.text) refers to generic_key.o(.text) for generic_key_extern_init
+    init.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_SetBits
+    init.o(.text) refers to uart_drv.o(.text) for uart_extern_usart_periph_clock_init
+    init.o(.text) refers to init.o(.bss) for .bss
+    init.o(.text) refers to data_storage_flash_w25q.o(.text) for data_storage_flash_extern_w25q_init
+    init.o(.text) refers to data_info_file.o(.text) for data_info_file_extern_data_info_boot_record
+    main.o(.text) refers to core_cm3.o(.emb_text) for __get_PSP
+    main.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    main.o(.text) refers to init.o(.text) for init_extern_system_init
+    main.o(.text) refers to usbtxrx.o(.text) for usb_extern_start_connect_init
+    main.o(.text) refers to generic_key.o(.text) for generic_key_extern_monitor_handle
+    main.o(.text) refers to isp_cmd_handle.o(.text) for isp_cmd_extern_pkt_main_handle
+    main.o(.text) refers to at_cmd_handle.o(.text) for at_cmd_extern_pkt_main_handle
+    main.o(.text) refers to gpio_drv.o(.text) for gpio_extern_led_system_flash
+    main.o(.text) refers to init.o(.bss) for system_run_ram
+    main.o(.text) refers to main.o(.data) for .data
+    stm32f10x.o(RESET) refers to stm32f10x.o(.text) for Reset_Handler
+    stm32f10x.o(RESET) refers to stm32f10x_it.o(.text) for NMI_Handler
+    stm32f10x.o(RESET) refers to main.o(.text) for HardFault_Handler
+    stm32f10x.o(.text) refers to stm32f10x.o(STACK) for __initial_sp
+    stm32f10x.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    at_cmd_handle.o(.text) refers to _scanf_int.o(.text) for _scanf_int
+    at_cmd_handle.o(.text) refers to strlen.o(.text) for strlen
+    at_cmd_handle.o(.text) refers to uart_drv.o(.text) for uart_extern_burn_and_at_uart_tx_buf
+    at_cmd_handle.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    at_cmd_handle.o(.text) refers to str_handle.o(.text) for StrFindSubString
+    at_cmd_handle.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    at_cmd_handle.o(.text) refers to __0sscanf.o(.text) for __0sscanf
+    at_cmd_handle.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_SetBits
+    at_cmd_handle.o(.text) refers to timer_drv.o(.text) for us_nop_delay
+    at_cmd_handle.o(.text) refers to at_uart_fifo_drv.o(.text) for uart_fifo_extern_clear_fifo
+    at_cmd_handle.o(.text) refers to init.o(.bss) for system_run_ram
+    at_cmd_handle.o(.text) refers to at_cmd_handle.o(.data) for .data
+    at_cmd_handle.o(.text) refers to at_cmd_handle.o(.bss) for .bss
+    at_cmd_handle.o(.text) refers to timer_drv.o(.data) for time_system_now_time
+    at_cmd_handle.o(.text) refers to at_cmd_handle.o(.constdata) for .constdata
+    at_cmd_handle.o(.text) refers to data_info_file.o(.text) for data_info_file_extern_setting_specified_param
+    at_cmd_handle.o(.text) refers to isp_cmd_handle.o(.text) for isp_cmd_extern_clear_g_isp_analysis
+    at_uart_fifo_drv.o(.text) refers to at_uart_fifo_drv.o(.bss) for .bss
+    inside_flash_drv.o(.text) refers to stm32f10x_flash.o(.text) for FLASH_Unlock
+    inside_flash_drv.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    inside_flash_drv.o(.text) refers to inside_flash_drv.o(.constdata) for .constdata
+    protocol_crc16.o(.text) refers to protocol_crc16.o(.constdata) for .constdata
+    protocol_msg.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    protocol_msg.o(.text) refers to protocol_crc16.o(.text) for protocol_extern_ccitt_crc16_calculation
+    protocol_msg.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    protocol_msg.o(.text) refers to protocol_msg.o(.constdata) for .constdata
+    str_handle.o(.text) refers to ffltui.o(.text) for __aeabi_ui2f
+    str_handle.o(.text) refers to fflti.o(.text) for __aeabi_i2f
+    str_handle.o(.text) refers to fdiv.o(.text) for __aeabi_fdiv
+    str_handle.o(.text) refers to dflti.o(.text) for __aeabi_i2d
+    str_handle.o(.text) refers to dmul.o(.text) for __aeabi_dmul
+    str_handle.o(.text) refers to dadd.o(.text) for __aeabi_dadd
+    str_handle.o(.text) refers to cdcmple.o(.text) for __aeabi_cdcmpeq
+    str_handle.o(.text) refers to ddiv.o(.text) for __aeabi_ddiv
+    gpio_drv.o(.text) refers to memcpya.o(.text) for __aeabi_memcpy4
+    gpio_drv.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphClockCmd
+    gpio_drv.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_DeInit
+    gpio_drv.o(.text) refers to gpio_drv.o(.constdata) for .constdata
+    gpio_drv.o(.text) refers to gpio_drv.o(.data) for .data
+    stm32f10x_it.o(.text) refers to timer_drv.o(.text) for init_IRQ_time_tick_handle
+    stm32f10x_it.o(.text) refers to usb_istr.o(.text) for USB_Istr
+    stm32f10x_it.o(.text) refers to uart_drv.o(.text) for uart_IRQ_interrupt_burn_and_at_uart_handle
+    stm32f10x_it.o(.text) refers to stm32f10x_tim.o(.text) for TIM_GetITStatus
+    stm32f10x_it.o(.text) refers to stm32f10x_usart.o(.text) for USART_SendData
+    timer_drv.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB1PeriphClockCmd
+    timer_drv.o(.text) refers to stm32f10x_tim.o(.text) for TIM_TimeBaseInit
+    timer_drv.o(.text) refers to timer_drv.o(.emb_text) for __nop__delay
+    timer_drv.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    timer_drv.o(.text) refers to generic_key.o(.text) for generic_key_extern_timer_1ms_handle
+    timer_drv.o(.text) refers to at_cmd_handle.o(.text) for bouffalo_isp_extern_device_fail_burn
+    timer_drv.o(.text) refers to timer_drv.o(.data) for .data
+    timer_drv.o(.text) refers to system_stm32f10x.o(.constdata) for SystemFrequency
+    timer_drv.o(.text) refers to main.o(.data) for sys_work_info
+    timer_drv.o(.text) refers to init.o(.bss) for system_run_ram
+    uart_drv.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphClockCmd
+    uart_drv.o(.text) refers to stm32f10x_usart.o(.text) for USART_StructInit
+    uart_drv.o(.text) refers to misc.o(.text) for NVIC_Init
+    uart_drv.o(.text) refers to at_uart_fifo_drv.o(.text) for uart_fifo_extern_rx_isr
+    uart_drv.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    spi_drv.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphClockCmd
+    spi_drv.o(.text) refers to stm32f10x_spi.o(.text) for SPI_Init
+    generic_key.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_ReadInputDataBit
+    generic_key.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    generic_key.o(.text) refers to at_cmd_handle.o(.text) for bouffalo_isp_extern_device_start_burn
+    generic_key.o(.text) refers to generic_key.o(.data) for .data
+    generic_key.o(.text) refers to generic_key.o(.bss) for .bss
+    generic_key.o(.text) refers to init.o(.bss) for system_run_ram
+    iap_dfu_guide.o(.text) refers to inside_flash_drv.o(.text) for inside_extern_flash_erase
+    iap_dfu_guide.o(.text) refers to timer_drv.o(.text) for us_nop_delay
+    iap_dfu_guide.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    iap_dfu_guide.o(.text) refers to core_cm3.o(.emb_text) for __set_MSP
+    iap_dfu_guide.o(.text) refers to iap_dfu_guide.o(.constdata) for .constdata
+    iap_dfu_msg.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    iap_dfu_msg.o(.text) refers to timer_drv.o(.text) for time_extern_system_set_now_time
+    iap_dfu_msg.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    iap_dfu_msg.o(.text) refers to printf8.o(i.__0sprintf$8) for __2sprintf
+    iap_dfu_msg.o(.text) refers to inside_flash_drv.o(.text) for inside_extern_flash_erase
+    iap_dfu_msg.o(.text) refers to iap_dfu_guide.o(.text) for iap_dfu_extern_guide_program_state_iap_replace
+    iap_dfu_msg.o(.text) refers to iap_dfu_msg.o(.bss) for .bss
+    iap_dfu_msg.o(.text) refers to iap_dfu_msg.o(.constdata) for .constdata
+    iap_dfu_msg.o(.text) refers to init.o(.bss) for system_run_ram
+    iap_dfu_msg.o(.text) refers to main.o(.data) for sys_work_info
+    iap_dfu_msg.o(.text) refers to usb_msg.o(.bss) for usb_msg_tx_buff
+    stm32f10x_gpio.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphResetCmd
+    stm32f10x_pwr.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB1PeriphResetCmd
+    stm32f10x_rcc.o(.text) refers to stm32f10x_rcc.o(.data) for .data
+    stm32f10x_spi.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphResetCmd
+    stm32f10x_tim.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB1PeriphResetCmd
+    stm32f10x_usart.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_APB2PeriphResetCmd
+    isp_cmd_handle.o(.text) refers to strlen.o(.text) for strlen
+    isp_cmd_handle.o(.text) refers to uart_drv.o(.text) for uart_extern_burn_and_at_uart_tx_buf
+    isp_cmd_handle.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    isp_cmd_handle.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    isp_cmd_handle.o(.text) refers to at_cmd_handle.o(.text) for bouffalo_isp_extern_device_fail_burn
+    isp_cmd_handle.o(.text) refers to timer_drv.o(.text) for ms_nop_delay
+    isp_cmd_handle.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_ResetBits
+    isp_cmd_handle.o(.text) refers to at_uart_fifo_drv.o(.text) for uart_fifo_extern_clear_fifo
+    isp_cmd_handle.o(.text) refers to isp_cmd_handle.o(.bss) for .bss
+    isp_cmd_handle.o(.text) refers to init.o(.bss) for system_run_ram
+    isp_cmd_handle.o(.text) refers to isp_cmd_handle.o(.constdata) for .constdata
+    burn_storage_flash_w25q.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_ResetBits
+    burn_storage_flash_w25q.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    burn_storage_flash_w25q.o(.text) refers to spi_drv.o(.text) for spi1_extern_spi1_init
+    burn_storage_flash_w25q.o(.text) refers to timer_drv.o(.text) for us_nop_delay
+    burn_storage_flash_w25q.o(.text) refers to burn_storage_flash_w25q.o(.bss) for .bss
+    data_info_file.o(.text) refers to memcpya.o(.text) for __aeabi_memcpy4
+    data_info_file.o(.text) refers to malloc.o(i.free) for free
+    data_info_file.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    data_info_file.o(.text) refers to data_storage_flash_w25q.o(.text) for data_storage_flash_extern_w25q_write
+    data_info_file.o(.text) refers to data_info_file.o(.constdata) for .constdata
+    data_info_file.o(.text) refers to data_info_file.o(.bss) for .bss
+    data_info_file.o(.text) refers to init.o(.bss) for g_page_data_burn
+    data_info_file.o(.text) refers to init.o(.bss) for system_run_ram
+    data_info_file.o(.text) refers to data_info_file.o(.data) for .data
+    data_info_file.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    data_storage_flash_w25q.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_ResetBits
+    data_storage_flash_w25q.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    data_storage_flash_w25q.o(.text) refers to spi_drv.o(.text) for spi2_extern_spi2_init
+    data_storage_flash_w25q.o(.text) refers to timer_drv.o(.text) for us_nop_delay
+    data_storage_flash_w25q.o(.text) refers to burn_storage_flash_w25q.o(.bss) for storage_flash_w25q_buf
+    trace_debug.o(.text) refers to stm32f10x_usart.o(.text) for USART_SendData
+    usb_drv.o(.text) refers to stm32f10x_rcc.o(.text) for RCC_USBCLKConfig
+    usb_drv.o(.text) refers to misc.o(.text) for NVIC_PriorityGroupConfig
+    usb_drv.o(.text) refers to stm32f10x_gpio.o(.text) for GPIO_ResetBits
+    usb_drv.o(.text) refers to usb_mem.o(.text) for UserToPMABufferCopy
+    usb_drv.o(.text) refers to usb_regs.o(.text) for SetEPTxCount
+    usb_drv.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    usb_drv.o(.text) refers to usb_init.o(.text) for USB_Init
+    usb_drv.o(.text) refers to usb_pwr.o(.data) for bDeviceState
+    usb_drv.o(.text) refers to usb_init.o(.bss) for Device_Info
+    usb_drv.o(.text) refers to usb_desc.o(.data) for Virtual_Com_Port_StringSerial
+    usb_drv.o(.text) refers to usb_drv.o(.bss) for .bss
+    usb_drv.o(.text) refers to usb_drv.o(.data) for .data
+    usb_drv.o(.text) refers to usb_drv.o(.constdata) for .constdata
+    usb_msg.o(.text) refers to usbtxrx.o(.text) for usb_extern_txrx_send_buf
+    usb_msg.o(.text) refers to protocol_crc16.o(.text) for protocol_extern_ccitt_crc16_calculation
+    usb_msg.o(.text) refers to printf8.o(i.__0printf$8) for __2printf
+    usb_msg.o(.text) refers to data_storage_flash_w25q.o(.text) for data_storage_flash_extern_w25q_erase_chip
+    usb_msg.o(.text) refers to init.o(.text) for init_extern_data_write_flash_data
+    usb_msg.o(.text) refers to usb_msg.o(.bss) for .bss
+    usb_msg.o(.text) refers to init.o(.bss) for system_run_ram
+    usb_msg.o(.text) refers to usb_msg.o(.constdata) for .constdata
+    usb_msg.o(.text) refers to main.o(.data) for sys_work_info
+    usb_msg.o(.text) refers to burn_storage_flash_w25q.o(.text) for burn_storage_flash_extern_w25q_erase_chip
+    usb_msg.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    usb_msg.o(.text) refers to printf8.o(i.__0sprintf$8) for __2sprintf
+    usb_msg.o(.text) refers to iap_dfu_msg.o(.text) for iap_msg_extern_package_handle
+    usb_msg.o(.text) refers to usb_msg.o(.data) for .data
+    usbtxrx.o(.text) refers to usb_drv.o(.text) for UsbDisConnect
+    usbtxrx.o(.text) refers to usb_msg.o(.text) for usb_extern_get_debug_msg_pkt
+    usbtxrx.o(.text) refers to usbtxrx.o(.data) for .data
+    usbtxrx.o(.text) refers to main.o(.data) for sys_work_info
+    usbtxrx.o(.text) refers to usbtxrx.o(.bss) for .bss
+    usb_core.o(.text) refers to usb_regs.o(.text) for ClearDTOG_TX
+    usb_core.o(.text) refers to usb_mem.o(.text) for UserToPMABufferCopy
+    usb_core.o(.text) refers to usb_init.o(.data) for pInformation
+    usb_core.o(.text) refers to usb_prop.o(.data) for Device_Table
+    usb_core.o(.text) refers to usb_core.o(.data) for .data
+    usb_core.o(.text) refers to usb_prop.o(.data) for Device_Property
+    usb_core.o(.text) refers to usb_int.o(.data) for SaveTState
+    usb_endp.o(.text) refers to usb_mem.o(.text) for UserToPMABufferCopy
+    usb_endp.o(.text) refers to usb_regs.o(.text) for SetEPTxCount
+    usb_endp.o(.text) refers to usb_sil.o(.text) for USB_SIL_Read
+    usb_endp.o(.text) refers to usb_drv.o(.text) for Handle_USBAsynchXfer
+    usb_endp.o(.text) refers to usb_drv.o(.bss) for TxTransfer
+    usb_endp.o(.text) refers to usb_drv.o(.data) for USB_Tx_State
+    usb_endp.o(.text) refers to usb_endp.o(.data) for .data
+    usb_endp.o(.text) refers to usb_pwr.o(.data) for bDeviceState
+    usb_init.o(.text) refers to usb_init.o(.bss) for .bss
+    usb_init.o(.text) refers to usb_init.o(.data) for .data
+    usb_init.o(.text) refers to usb_prop.o(.data) for Device_Property
+    usb_init.o(.text) refers to usb_prop.o(.data) for User_Standard_Requests
+    usb_int.o(.text) refers to usb_core.o(.text) for In0_Process
+    usb_int.o(.text) refers to usb_int.o(.data) for .data
+    usb_int.o(.text) refers to usb_istr.o(.data) for wIstr
+    usb_int.o(.text) refers to usb_init.o(.data) for EPindex
+    usb_int.o(.text) refers to usb_istr.o(.data) for pEpInt_OUT
+    usb_int.o(.text) refers to usb_istr.o(.data) for pEpInt_IN
+    usb_istr.o(.text) refers to usb_endp.o(.text) for SOF_Callback
+    usb_istr.o(.text) refers to usb_int.o(.text) for CTR_LP
+    usb_istr.o(.text) refers to usb_istr.o(.data) for .data
+    usb_istr.o(.text) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_istr.o(.text) refers to usb_prop.o(.data) for Device_Property
+    usb_istr.o(.data) refers to usb_endp.o(.text) for EP1_IN_Callback
+    usb_istr.o(.data) refers to usb_core.o(.text) for NOP_Process
+    usb_istr.o(.data) refers to usb_core.o(.text) for NOP_Process
+    usb_istr.o(.data) refers to usb_endp.o(.text) for EP3_OUT_Callback
+    usb_prop.o(.text) refers to usb_drv.o(.text) for Get_SerialNum
+    usb_prop.o(.text) refers to usb_pwr.o(.text) for PowerOn
+    usb_prop.o(.text) refers to usb_sil.o(.text) for USB_SIL_Init
+    usb_prop.o(.text) refers to usb_regs.o(.text) for SetBTABLE
+    usb_prop.o(.text) refers to usb_core.o(.text) for SetDeviceAddress
+    usb_prop.o(.text) refers to usb_drv.o(.data) for USB_Tx_State
+    usb_prop.o(.text) refers to usb_init.o(.data) for pInformation
+    usb_prop.o(.text) refers to usb_pwr.o(.data) for bDeviceState
+    usb_prop.o(.text) refers to usb_desc.o(.constdata) for Virtual_Com_Port_ConfigDescriptor
+    usb_prop.o(.text) refers to usb_prop.o(.data) for .data
+    usb_prop.o(.text) refers to usb_init.o(.bss) for Device_Info
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for Virtual_Com_Port_DeviceDescriptor
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for Virtual_Com_Port_ConfigDescriptor
+    usb_prop.o(.data) refers to usb_prop.o(.text) for Virtual_Com_Port_init
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for Virtual_Com_Port_StringLangID
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for Virtual_Com_Port_StringVendor
+    usb_prop.o(.data) refers to usb_desc.o(.constdata) for Virtual_Com_Port_StringProduct
+    usb_prop.o(.data) refers to usb_desc.o(.data) for Virtual_Com_Port_StringSerial
+    usb_prop.o(.data) refers to usb_core.o(.text) for NOP_Process
+    usb_prop.o(.data) refers to usb_prop.o(.text) for Virtual_Com_Port_SetConfiguration
+    usb_pwr.o(.text) refers to usb_drv.o(.text) for Enter_LowPowerMode
+    usb_pwr.o(.text) refers to usb_init.o(.data) for wInterrupt_Mask
+    usb_pwr.o(.text) refers to usb_pwr.o(.data) for .data
+    usb_sil.o(.text) refers to usb_regs.o(.text) for GetEPTxAddr
+    usb_sil.o(.text) refers to usb_mem.o(.text) for UserToPMABufferCopy
+    usb_sil.o(.text) refers to usb_init.o(.data) for wInterrupt_Mask
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    printfb.o(i.__0fprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0fprintf$bare) refers to trace_debug.o(.text) for fputc
+    printfb.o(i.__0printf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0printf$bare) refers to trace_debug.o(.text) for fputc
+    printfb.o(i.__0printf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printfb.o(i.__0vfprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vfprintf$bare) refers to trace_debug.o(.text) for fputc
+    printfb.o(i.__0vprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vprintf$bare) refers to trace_debug.o(.text) for fputc
+    printfb.o(i.__0vprintf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printf0.o(i.__0fprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0fprintf$0) refers to trace_debug.o(.text) for fputc
+    printf0.o(i.__0printf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0printf$0) refers to trace_debug.o(.text) for fputc
+    printf0.o(i.__0printf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf0.o(i.__0vfprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vfprintf$0) refers to trace_debug.o(.text) for fputc
+    printf0.o(i.__0vprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vprintf$0) refers to trace_debug.o(.text) for fputc
+    printf0.o(i.__0vprintf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf1.o(i.__0fprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0fprintf$1) refers to trace_debug.o(.text) for fputc
+    printf1.o(i.__0printf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0printf$1) refers to trace_debug.o(.text) for fputc
+    printf1.o(i.__0printf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i.__0vfprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vfprintf$1) refers to trace_debug.o(.text) for fputc
+    printf1.o(i.__0vprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vprintf$1) refers to trace_debug.o(.text) for fputc
+    printf1.o(i.__0vprintf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf2.o(i.__0fprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0fprintf$2) refers to trace_debug.o(.text) for fputc
+    printf2.o(i.__0printf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0printf$2) refers to trace_debug.o(.text) for fputc
+    printf2.o(i.__0printf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf2.o(i.__0vfprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vfprintf$2) refers to trace_debug.o(.text) for fputc
+    printf2.o(i.__0vprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vprintf$2) refers to trace_debug.o(.text) for fputc
+    printf2.o(i.__0vprintf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf3.o(i.__0fprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0fprintf$3) refers to trace_debug.o(.text) for fputc
+    printf3.o(i.__0printf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0printf$3) refers to trace_debug.o(.text) for fputc
+    printf3.o(i.__0printf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i.__0vfprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vfprintf$3) refers to trace_debug.o(.text) for fputc
+    printf3.o(i.__0vprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vprintf$3) refers to trace_debug.o(.text) for fputc
+    printf3.o(i.__0vprintf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf4.o(i.__0fprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0fprintf$4) refers to trace_debug.o(.text) for fputc
+    printf4.o(i.__0printf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0printf$4) refers to trace_debug.o(.text) for fputc
+    printf4.o(i.__0printf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i.__0vfprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vfprintf$4) refers to trace_debug.o(.text) for fputc
+    printf4.o(i.__0vprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vprintf$4) refers to trace_debug.o(.text) for fputc
+    printf4.o(i.__0vprintf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf5.o(i.__0fprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0fprintf$5) refers to trace_debug.o(.text) for fputc
+    printf5.o(i.__0printf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0printf$5) refers to trace_debug.o(.text) for fputc
+    printf5.o(i.__0printf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i.__0vfprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vfprintf$5) refers to trace_debug.o(.text) for fputc
+    printf5.o(i.__0vprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vprintf$5) refers to trace_debug.o(.text) for fputc
+    printf5.o(i.__0vprintf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf6.o(i.__0fprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0fprintf$6) refers to trace_debug.o(.text) for fputc
+    printf6.o(i.__0printf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0printf$6) refers to trace_debug.o(.text) for fputc
+    printf6.o(i.__0printf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i.__0vfprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vfprintf$6) refers to trace_debug.o(.text) for fputc
+    printf6.o(i.__0vprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vprintf$6) refers to trace_debug.o(.text) for fputc
+    printf6.o(i.__0vprintf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_pre_padding) for _printf_pre_padding
+    printf6.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_post_padding) for _printf_post_padding
+    printf7.o(i.__0fprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0fprintf$7) refers to trace_debug.o(.text) for fputc
+    printf7.o(i.__0printf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0printf$7) refers to trace_debug.o(.text) for fputc
+    printf7.o(i.__0printf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i.__0vfprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vfprintf$7) refers to trace_debug.o(.text) for fputc
+    printf7.o(i.__0vprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vprintf$7) refers to trace_debug.o(.text) for fputc
+    printf7.o(i.__0vprintf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_pre_padding) for _printf_pre_padding
+    printf7.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_post_padding) for _printf_post_padding
+    printf8.o(i.__0fprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0fprintf$8) refers to trace_debug.o(.text) for fputc
+    printf8.o(i.__0printf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0printf$8) refers to trace_debug.o(.text) for fputc
+    printf8.o(i.__0printf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i.__0vfprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vfprintf$8) refers to trace_debug.o(.text) for fputc
+    printf8.o(i.__0vprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vprintf$8) refers to trace_debug.o(.text) for fputc
+    printf8.o(i.__0vprintf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_pre_padding) for _printf_pre_padding
+    printf8.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i.__0fprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0fprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0fprintf) refers to trace_debug.o(.text) for fputc
+    printfa.o(i.__0printf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0printf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0printf) refers to trace_debug.o(.text) for fputc
+    printfa.o(i.__0printf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0snprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0snprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0snprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0sprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0sprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0sprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i.__0vfprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vfprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vfprintf) refers to trace_debug.o(.text) for fputc
+    printfa.o(i.__0vprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vprintf) refers to trace_debug.o(.text) for fputc
+    printfa.o(i.__0vprintf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0vsnprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0vsprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i._fp_digits) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._fp_digits) refers to dmul.o(.text) for __aeabi_dmul
+    printfa.o(i._fp_digits) refers to ddiv.o(.text) for __aeabi_ddiv
+    printfa.o(i._fp_digits) refers to cdrcmple.o(.text) for __aeabi_cdrcmple
+    printfa.o(i._fp_digits) refers to dadd.o(.text) for __aeabi_dadd
+    printfa.o(i._fp_digits) refers to dfixul.o(.text) for __aeabi_d2ulz
+    printfa.o(i._fp_digits) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_pre_padding) for _printf_pre_padding
+    printfa.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i._printf_core) refers to printfa.o(i._fp_digits) for _fp_digits
+    printfa.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printfa.o(i._printf_post_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_pre_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._snputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._sputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    malloc.o(i.free) refers to mvars.o(.data) for __microlib_freelist
+    malloc.o(i.malloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    malloc.o(i.malloc) refers to mvars.o(.data) for __microlib_freelist
+    malloc.o(i.malloc) refers to stm32f10x.o(HEAP) for __heap_base
+    mallocr.o(i.__free$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.__malloc$realloc) refers to mallocr.o(i.internal_alloc) for internal_alloc
+    mallocr.o(i.__malloc$realloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    mallocr.o(i.__malloc$realloc) refers to stm32f10x.o(HEAP) for __heap_base
+    mallocr.o(i.__malloc$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.internal_alloc) refers to memcpya.o(.text) for __aeabi_memcpy
+    mallocr.o(i.internal_alloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.realloc) refers to mallocr.o(i.__free$realloc) for __free$realloc
+    mallocr.o(i.realloc) refers to mallocr.o(i.internal_alloc) for internal_alloc
+    mallocr.o(i.realloc) refers to mallocr.o(i.__malloc$realloc) for __malloc$realloc
+    mallocr.o(i.realloc) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__aligned_malloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    malloca.o(i.__aligned_malloc) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__aligned_malloc) refers to stm32f10x.o(HEAP) for __heap_base
+    malloca.o(i.__free$memalign) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__malloc$memalign) refers to malloca.o(i.__aligned_malloc) for __aligned_malloc
+    mallocra.o(i.__aligned_malloc$realloc) refers to mallocra.o(i.internal_alloc) for internal_alloc
+    mallocra.o(i.__aligned_malloc$realloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    mallocra.o(i.__aligned_malloc$realloc) refers to stm32f10x.o(HEAP) for __heap_base
+    mallocra.o(i.__aligned_malloc$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.__free$realloc$memalign) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.__malloc$realloc$memalign) refers to mallocra.o(i.__aligned_malloc$realloc) for __aligned_malloc$realloc
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.__free$realloc$memalign) for __free$realloc$memalign
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.internal_alloc) for internal_alloc
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.__malloc$realloc$memalign) for __malloc$realloc$memalign
+    mallocra.o(i.__realloc$memalign) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.internal_alloc) refers to memcpya.o(.text) for __aeabi_memcpy
+    mallocra.o(i.internal_alloc) refers to mvars.o(.data) for __microlib_freelist
+    __0sscanf.o(.text) refers to scanf_char.o(.text) for __vfscanf_char
+    __0sscanf.o(.text) refers to _sgetc.o(.text) for _sgetc
+    _scanf_int.o(.text) refers to _chval.o(.text) for _chval
+    fdiv.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fdiv.o(.text) refers to fepilogue.o(.text) for _float_round
+    dadd.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dadd.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llsshr.o(.text) for __aeabi_lasr
+    dadd.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    dmul.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dmul.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    ddiv.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    ddiv.o(.text) refers to depilogue.o(.text) for _double_round
+    fflti.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fflti.o(.text) refers to fepilogue.o(.text) for _float_epilogue
+    ffltui.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    ffltui.o(.text) refers to fepilogue.o(.text) for _float_epilogue
+    dflti.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dflti.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    cdcmple.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to stm32f10x.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to stm32f10x.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(.text) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(.text) for main
+    uldiv.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    uldiv.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    scanf_char.o(.text) refers to _scanf.o(.text) for __vfscanf
+    scanf_char.o(.text) refers to isspace_c.o(.text) for isspace
+    depilogue.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    depilogue.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dfixul.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dfixul.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+    isspace_c.o(.text) refers to ctype_c.o(.text) for __ctype_lookup
+    _scanf.o(.text) refers (Weak) to _scanf_int.o(.text) for _scanf_int
+    ctype_c.o(.text) refers to ctype_c.o(.constdata) for .constdata
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing stm32f10x.o(HEAP), (4096 bytes).
+    Removing protocol_msg.o(.text), (448 bytes).
+    Removing protocol_msg.o(.constdata), (135 bytes).
+    Removing eflash_boot_loader_40m_file.o(.constdata), (180 bytes).
+    Removing eflash_boot_loader_40m_file.o(.constdata), (20 bytes).
+    Removing eflash_boot_loader_40m_file.o(.constdata), (32672 bytes).
+    Removing spi_drv.o(.bss), (18 bytes).
+    Removing system_stm32f10x.o(.constdata), (4 bytes).
+    Removing system_stm32f10x.o(.constdata), (4 bytes).
+    Removing system_stm32f10x.o(.constdata), (4 bytes).
+    Removing system_stm32f10x.o(.constdata), (4 bytes).
+    Removing stm32f10x_exti.o(.text), (232 bytes).
+    Removing stm32f10x_pwr.o(.text), (164 bytes).
+    Removing data_info_file.o(.bss), (256 bytes).
+    Removing usb_drv.o(.bss), (16 bytes).
+    Removing usb_drv.o(.data), (4 bytes).
+    Removing usb_drv.o(.data), (4 bytes).
+    Removing usb_drv.o(.data), (4 bytes).
+    Removing usb_drv.o(.data), (1 bytes).
+    Removing usbtxrx.o(.data), (1 bytes).
+    Removing usb_init.o(.data), (2 bytes).
+    Removing usb_pwr.o(.data), (1 bytes).
+    Removing dfixul.o(.text), (48 bytes).
+    Removing cdrcmple.o(.text), (40 bytes).
+
+24 unused section(s) (total 38358 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/../cmprslib/zerorunl2.c          0x00000000   Number         0  __dczerorl2.o ABSOLUTE
+    ../clib/microlib/ctype/ctype.c           0x00000000   Number         0  ctype_c.o ABSOLUTE
+    ../clib/microlib/ctype/ctype.c           0x00000000   Number         0  isspace_c.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uldiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  malloca.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  mallocra.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  mallocr.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  malloc.o ABSOLUTE
+    ../clib/microlib/malloc/mvars.c          0x00000000   Number         0  mvars.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf6.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf5.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf4.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf0.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf3.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfb.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf2.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf1.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfa.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf8.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf7.o ABSOLUTE
+    ../clib/microlib/printf/stubs.s          0x00000000   Number         0  stubs.o ABSOLUTE
+    ../clib/microlib/stdio/streams.c         0x00000000   Number         0  stdout.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpyb.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpya.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/string/strlen.c         0x00000000   Number         0  strlen.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  _scanf.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  _scanf_int.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  __0sscanf.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  _sgetc.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  scanf_char.o ABSOLUTE
+    ../clib/scanf.c                          0x00000000   Number         0  _chval.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  fdiv.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  fepilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixul.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  fflti.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  ffltui.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  dflti.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    ..\\source\\drv\\timer_drv.c             0x00000000   Number         0  timer_drv.o ABSOLUTE
+    ..\\source\\lib\\CMSIS\\Core\\CM3\\core_cm3.c 0x00000000   Number         0  core_cm3.o ABSOLUTE
+    ..\source\app\init.c                     0x00000000   Number         0  init.o ABSOLUTE
+    ..\source\app\main.c                     0x00000000   Number         0  main.o ABSOLUTE
+    ..\source\asm\STM32F10x.s                0x00000000   Number         0  stm32f10x.o ABSOLUTE
+    ..\source\at_cmd\at_cmd_handle.c         0x00000000   Number         0  at_cmd_handle.o ABSOLUTE
+    ..\source\at_cmd\at_uart_fifo_drv.c      0x00000000   Number         0  at_uart_fifo_drv.o ABSOLUTE
+    ..\source\basics\inside_flash_drv.c      0x00000000   Number         0  inside_flash_drv.o ABSOLUTE
+    ..\source\basics\protocol_crc16.c        0x00000000   Number         0  protocol_crc16.o ABSOLUTE
+    ..\source\basics\protocol_msg.c          0x00000000   Number         0  protocol_msg.o ABSOLUTE
+    ..\source\basics\str_handle.c            0x00000000   Number         0  str_handle.o ABSOLUTE
+    ..\source\bl_bootload\eflash_boot_loader_40m_file.c 0x00000000   Number         0  eflash_boot_loader_40m_file.o ABSOLUTE
+    ..\source\drv\generic_key.c              0x00000000   Number         0  generic_key.o ABSOLUTE
+    ..\source\drv\gpio_drv.c                 0x00000000   Number         0  gpio_drv.o ABSOLUTE
+    ..\source\drv\spi_drv.c                  0x00000000   Number         0  spi_drv.o ABSOLUTE
+    ..\source\drv\stm32f10x_it.c             0x00000000   Number         0  stm32f10x_it.o ABSOLUTE
+    ..\source\drv\timer_drv.c                0x00000000   Number         0  timer_drv.o ABSOLUTE
+    ..\source\drv\uart_drv.c                 0x00000000   Number         0  uart_drv.o ABSOLUTE
+    ..\source\iap\iap_dfu_guide.c            0x00000000   Number         0  iap_dfu_guide.o ABSOLUTE
+    ..\source\iap\iap_dfu_msg.c              0x00000000   Number         0  iap_dfu_msg.o ABSOLUTE
+    ..\source\isp_cmd\isp_cmd_handle.c       0x00000000   Number         0  isp_cmd_handle.o ABSOLUTE
+    ..\source\lib\CMSIS\Core\CM3\core_cm3.c  0x00000000   Number         0  core_cm3.o ABSOLUTE
+    ..\source\lib\CMSIS\Core\CM3\system_stm32f10x.c 0x00000000   Number         0  system_stm32f10x.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\misc.c 0x00000000   Number         0  misc.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_exti.c 0x00000000   Number         0  stm32f10x_exti.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_flash.c 0x00000000   Number         0  stm32f10x_flash.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_gpio.c 0x00000000   Number         0  stm32f10x_gpio.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_pwr.c 0x00000000   Number         0  stm32f10x_pwr.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_rcc.c 0x00000000   Number         0  stm32f10x_rcc.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_spi.c 0x00000000   Number         0  stm32f10x_spi.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_tim.c 0x00000000   Number         0  stm32f10x_tim.o ABSOLUTE
+    ..\source\lib\STM32F10x_StdPeriph_Driver\src\stm32f10x_usart.c 0x00000000   Number         0  stm32f10x_usart.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_core.c     0x00000000   Number         0  usb_core.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_desc.c     0x00000000   Number         0  usb_desc.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_endp.c     0x00000000   Number         0  usb_endp.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_init.c     0x00000000   Number         0  usb_init.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_int.c      0x00000000   Number         0  usb_int.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_istr.c     0x00000000   Number         0  usb_istr.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_mem.c      0x00000000   Number         0  usb_mem.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_prop.c     0x00000000   Number         0  usb_prop.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_pwr.c      0x00000000   Number         0  usb_pwr.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_regs.c     0x00000000   Number         0  usb_regs.o ABSOLUTE
+    ..\source\lib\usb_cdc\src\usb_sil.c      0x00000000   Number         0  usb_sil.o ABSOLUTE
+    ..\source\storage_burn\burn_storage_flash_w25q.c 0x00000000   Number         0  burn_storage_flash_w25q.o ABSOLUTE
+    ..\source\storage_burn\data_info_file.c  0x00000000   Number         0  data_info_file.o ABSOLUTE
+    ..\source\storage_burn\data_storage_flash_w25q.c 0x00000000   Number         0  data_storage_flash_w25q.o ABSOLUTE
+    ..\source\trace\trace_debug.c            0x00000000   Number         0  trace_debug.o ABSOLUTE
+    ..\source\usb_handle\usbTxRx.c           0x00000000   Number         0  usbtxrx.o ABSOLUTE
+    ..\source\usb_handle\usb_drv.c           0x00000000   Number         0  usb_drv.o ABSOLUTE
+    ..\source\usb_handle\usb_msg.c           0x00000000   Number         0  usb_msg.o ABSOLUTE
+    cdcmple.s                                0x00000000   Number         0  cdcmple.o ABSOLUTE
+    cdrcmple.s                               0x00000000   Number         0  cdrcmple.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    RESET                                    0x08000000   Section      304  stm32f10x.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000130   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000130   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x08000134   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000138   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000138   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000138   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000D                 0x08000140   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x08000140   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x08000140   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x08000140   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .emb_text                                0x08000144   Section       30  timer_drv.o(.emb_text)
+    .emb_text                                0x08000164   Section       32  core_cm3.o(.emb_text)
+    .text                                    0x08000184   Section        0  init.o(.text)
+    .text                                    0x0800094c   Section        0  main.o(.text)
+    .text                                    0x08000b7c   Section       48  stm32f10x.o(.text)
+    .text                                    0x08000bac   Section        0  at_cmd_handle.o(.text)
+    .text                                    0x08001888   Section        0  at_uart_fifo_drv.o(.text)
+    .text                                    0x08001930   Section        0  inside_flash_drv.o(.text)
+    .text                                    0x08001a74   Section        0  protocol_crc16.o(.text)
+    .text                                    0x08001acc   Section        0  str_handle.o(.text)
+    .text                                    0x08001e74   Section        0  gpio_drv.o(.text)
+    .text                                    0x08001f60   Section        0  stm32f10x_it.o(.text)
+    .text                                    0x08001fc4   Section        0  timer_drv.o(.text)
+    .text                                    0x0800214c   Section        0  uart_drv.o(.text)
+    .text                                    0x080023b8   Section        0  spi_drv.o(.text)
+    .text                                    0x080026bc   Section        0  generic_key.o(.text)
+    .text                                    0x08002874   Section        0  iap_dfu_guide.o(.text)
+    .text                                    0x08002c8c   Section        0  iap_dfu_msg.o(.text)
+    .text                                    0x08003490   Section        0  system_stm32f10x.o(.text)
+    SetSysClockTo72                          0x08003491   Thumb Code   160  system_stm32f10x.o(.text)
+    .text                                    0x08003570   Section        0  misc.o(.text)
+    .text                                    0x08003620   Section        0  stm32f10x_flash.o(.text)
+    .text                                    0x080039f8   Section        0  stm32f10x_gpio.o(.text)
+    .text                                    0x08003c30   Section        0  stm32f10x_rcc.o(.text)
+    .text                                    0x08003ef0   Section        0  stm32f10x_spi.o(.text)
+    .text                                    0x08004164   Section        0  stm32f10x_tim.o(.text)
+    TI2_Config                               0x0800441f   Thumb Code    54  stm32f10x_tim.o(.text)
+    TI1_Config                               0x08004a4f   Thumb Code    46  stm32f10x_tim.o(.text)
+    .text                                    0x08004a7c   Section        0  stm32f10x_usart.o(.text)
+    .text                                    0x08004d54   Section        0  isp_cmd_handle.o(.text)
+    .text                                    0x080050ec   Section        0  burn_storage_flash_w25q.o(.text)
+    .text                                    0x0800553c   Section        0  data_info_file.o(.text)
+    .text                                    0x080060e4   Section        0  data_storage_flash_w25q.o(.text)
+    .text                                    0x08006598   Section        0  trace_debug.o(.text)
+    .text                                    0x080065bc   Section        0  usb_drv.o(.text)
+    IntToUnicode                             0x0800662d   Thumb Code    56  usb_drv.o(.text)
+    .text                                    0x080067f4   Section        0  usb_msg.o(.text)
+    datafile_static_iap_start_check          0x08007b95   Thumb Code    58  usb_msg.o(.text)
+    burn_fw_static_iap_start_check           0x08007bcf   Thumb Code    58  usb_msg.o(.text)
+    .text                                    0x08007c98   Section        0  usbtxrx.o(.text)
+    .text                                    0x08007dc8   Section        0  usb_core.o(.text)
+    DataStageIn                              0x08008063   Thumb Code   160  usb_core.o(.text)
+    NoData_Setup0                            0x08008103   Thumb Code   236  usb_core.o(.text)
+    Data_Setup0                              0x080081ef   Thumb Code   376  usb_core.o(.text)
+    DataStageOut                             0x080084b9   Thumb Code   140  usb_core.o(.text)
+    .text                                    0x08008570   Section        0  usb_endp.o(.text)
+    .text                                    0x0800863c   Section        0  usb_init.o(.text)
+    .text                                    0x08008664   Section        0  usb_int.o(.text)
+    .text                                    0x08008814   Section        0  usb_istr.o(.text)
+    .text                                    0x08008874   Section        0  usb_mem.o(.text)
+    .text                                    0x080088b8   Section        0  usb_prop.o(.text)
+    .text                                    0x08008abc   Section        0  usb_pwr.o(.text)
+    .text                                    0x08008ba0   Section        0  usb_regs.o(.text)
+    .text                                    0x0800920c   Section        0  usb_sil.o(.text)
+    .text                                    0x08009278   Section        0  memcpya.o(.text)
+    .text                                    0x0800929c   Section        0  memseta.o(.text)
+    .text                                    0x080092c0   Section        0  strlen.o(.text)
+    .text                                    0x080092d0   Section        0  __0sscanf.o(.text)
+    .text                                    0x08009308   Section        0  _scanf_int.o(.text)
+    .text                                    0x08009458   Section        0  fdiv.o(.text)
+    .text                                    0x080094d8   Section        0  dadd.o(.text)
+    .text                                    0x08009626   Section        0  dmul.o(.text)
+    .text                                    0x0800970a   Section        0  ddiv.o(.text)
+    .text                                    0x080097e8   Section        0  fflti.o(.text)
+    .text                                    0x080097fa   Section        0  ffltui.o(.text)
+    .text                                    0x08009804   Section        0  dflti.o(.text)
+    .text                                    0x08009828   Section       40  cdcmple.o(.text)
+    .text                                    0x08009850   Section        0  uldiv.o(.text)
+    .text                                    0x080098b2   Section        0  llshl.o(.text)
+    .text                                    0x080098d0   Section        0  llsshr.o(.text)
+    .text                                    0x080098f4   Section        0  _chval.o(.text)
+    .text                                    0x08009910   Section        0  scanf_char.o(.text)
+    _scanf_char_input                        0x08009911   Thumb Code    12  scanf_char.o(.text)
+    .text                                    0x08009938   Section        0  _sgetc.o(.text)
+    .text                                    0x08009978   Section        0  fepilogue.o(.text)
+    .text                                    0x08009978   Section        0  iusefp.o(.text)
+    .text                                    0x080099e4   Section        0  depilogue.o(.text)
+    .text                                    0x08009aa4   Section       36  init.o(.text)
+    .text                                    0x08009ac8   Section        0  llushr.o(.text)
+    .text                                    0x08009ae8   Section        0  isspace_c.o(.text)
+    .text                                    0x08009af4   Section        0  _scanf.o(.text)
+    .text                                    0x08009e20   Section        0  ctype_c.o(.text)
+    .text                                    0x08009e48   Section        0  __dczerorl2.o(.text)
+    i.__0printf$8                            0x08009ea4   Section        0  printf8.o(i.__0printf$8)
+    i.__0sprintf$8                           0x08009ec4   Section        0  printf8.o(i.__0sprintf$8)
+    i.__scatterload_copy                     0x08009eec   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08009efa   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08009efc   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i._printf_core                           0x08009f0c   Section        0  printf8.o(i._printf_core)
+    _printf_core                             0x08009f0d   Thumb Code   988  printf8.o(i._printf_core)
+    i._printf_post_padding                   0x0800a314   Section        0  printf8.o(i._printf_post_padding)
+    _printf_post_padding                     0x0800a315   Thumb Code    38  printf8.o(i._printf_post_padding)
+    i._printf_pre_padding                    0x0800a33a   Section        0  printf8.o(i._printf_pre_padding)
+    _printf_pre_padding                      0x0800a33b   Thumb Code    48  printf8.o(i._printf_pre_padding)
+    i._sputc                                 0x0800a36a   Section        0  printf8.o(i._sputc)
+    _sputc                                   0x0800a36b   Thumb Code    10  printf8.o(i._sputc)
+    i.free                                   0x0800a374   Section        0  malloc.o(i.free)
+    .constdata                               0x0800a3c4   Section      376  at_cmd_handle.o(.constdata)
+    .constdata                               0x0800a53c   Section      155  inside_flash_drv.o(.constdata)
+    .constdata                               0x0800a5d8   Section     1024  protocol_crc16.o(.constdata)
+    sc_protocol_ccitt_crc_table              0x0800a5d8   Data         512  protocol_crc16.o(.constdata)
+    sc_protocol_modbus_crc_table             0x0800a7d8   Data         512  protocol_crc16.o(.constdata)
+    .constdata                               0x0800a9d8   Section      112  gpio_drv.o(.constdata)
+    .constdata                               0x0800aa48   Section      154  iap_dfu_guide.o(.constdata)
+    .constdata                               0x0800aae4   Section      288  iap_dfu_msg.o(.constdata)
+    .constdata                               0x0800ac04   Section        4  system_stm32f10x.o(.constdata)
+    .constdata                               0x0800ac08   Section       91  isp_cmd_handle.o(.constdata)
+    .constdata                               0x0800ac64   Section     1015  data_info_file.o(.constdata)
+    .constdata                               0x0800b05c   Section       12  usb_drv.o(.constdata)
+    .constdata                               0x0800b068   Section      138  usb_msg.o(.constdata)
+    .constdata                               0x0800b0f2   Section       18  usb_desc.o(.constdata)
+    .constdata                               0x0800b104   Section       67  usb_desc.o(.constdata)
+    .constdata                               0x0800b147   Section        4  usb_desc.o(.constdata)
+    .constdata                               0x0800b14b   Section       38  usb_desc.o(.constdata)
+    .constdata                               0x0800b171   Section       50  usb_desc.o(.constdata)
+    .constdata                               0x0800b1a3   Section       64  ctype_c.o(.constdata)
+    .data                                    0x20000000   Section        4  main.o(.data)
+    .data                                    0x20000004   Section       20  at_cmd_handle.o(.data)
+    find_fw_sign                             0x20000004   Data           1  at_cmd_handle.o(.data)
+    find_cmd_head_sign                       0x20000005   Data           1  at_cmd_handle.o(.data)
+    now_license_used_index                   0x20000008   Data           4  at_cmd_handle.o(.data)
+    last_time                                0x20000010   Data           4  at_cmd_handle.o(.data)
+    last_time                                0x20000014   Data           4  at_cmd_handle.o(.data)
+    .data                                    0x20000018   Section        1  gpio_drv.o(.data)
+    g_led_on                                 0x20000018   Data           1  gpio_drv.o(.data)
+    .data                                    0x2000001c   Section       12  timer_drv.o(.data)
+    time_1s                                  0x2000001c   Data           4  timer_drv.o(.data)
+    time_100ms                               0x20000020   Data           4  timer_drv.o(.data)
+    .data                                    0x20000028   Section        6  generic_key.o(.data)
+    ok_time                                  0x20000028   Data           1  generic_key.o(.data)
+    ng_time                                  0x20000029   Data           1  generic_key.o(.data)
+    key_monitor_struct_buf                   0x2000002a   Data           4  generic_key.o(.data)
+    .data                                    0x2000002e   Section       20  stm32f10x_rcc.o(.data)
+    ADCPrescTable                            0x2000002e   Data           4  stm32f10x_rcc.o(.data)
+    APBAHBPrescTable                         0x20000032   Data          16  stm32f10x_rcc.o(.data)
+    .data                                    0x20000044   Section        4  data_info_file.o(.data)
+    i                                        0x20000044   Data           4  data_info_file.o(.data)
+    .data                                    0x20000048   Section        2  usb_drv.o(.data)
+    .data                                    0x2000004a   Section        1  usb_msg.o(.data)
+    usb_pkt_flag                             0x2000004a   Data           1  usb_msg.o(.data)
+    .data                                    0x2000004c   Section        4  usbtxrx.o(.data)
+    .data                                    0x20000050   Section        4  usb_core.o(.data)
+    .data                                    0x20000054   Section       26  usb_desc.o(.data)
+    .data                                    0x20000070   Section        8  usb_endp.o(.data)
+    last_trans_bytes                         0x20000070   Data           1  usb_endp.o(.data)
+    FrameCount                               0x20000074   Data           4  usb_endp.o(.data)
+    .data                                    0x20000078   Section        1  usb_init.o(.data)
+    .data                                    0x2000007c   Section       12  usb_init.o(.data)
+    .data                                    0x20000088   Section        2  usb_init.o(.data)
+    .data                                    0x2000008a   Section        4  usb_int.o(.data)
+    .data                                    0x2000008e   Section        4  usb_istr.o(.data)
+    .data                                    0x20000094   Section       28  usb_istr.o(.data)
+    .data                                    0x200000b0   Section       28  usb_istr.o(.data)
+    .data                                    0x200000cc   Section      108  usb_prop.o(.data)
+    .data                                    0x20000138   Section        2  usb_prop.o(.data)
+    .data                                    0x2000013c   Section       36  usb_prop.o(.data)
+    .data                                    0x20000160   Section        4  usb_pwr.o(.data)
+    .data                                    0x20000164   Section        2  usb_pwr.o(.data)
+    .data                                    0x20000168   Section        4  stdout.o(.data)
+    .data                                    0x2000016c   Section        4  mvars.o(.data)
+    .bss                                     0x20000170   Section      808  init.o(.bss)
+    .bss                                     0x20000498   Section     4096  init.o(.bss)
+    .bss                                     0x20001498   Section     1644  at_cmd_handle.o(.bss)
+    .bss                                     0x20001b04   Section     5136  at_uart_fifo_drv.o(.bss)
+    s_fifo_rx                                0x20001b04   Data        5136  at_uart_fifo_drv.o(.bss)
+    .bss                                     0x20002f14   Section       38  generic_key.o(.bss)
+    key_q                                    0x20002f14   Data          38  generic_key.o(.bss)
+    .bss                                     0x20002f3c   Section      284  iap_dfu_msg.o(.bss)
+    s_iap_info                               0x20002f3c   Data         284  iap_dfu_msg.o(.bss)
+    .bss                                     0x20003058   Section      520  isp_cmd_handle.o(.bss)
+    .bss                                     0x20003260   Section     4096  burn_storage_flash_w25q.o(.bss)
+    .bss                                     0x20004260   Section      256  data_info_file.o(.bss)
+    .bss                                     0x20004360   Section       48  usb_drv.o(.bss)
+    .bss                                     0x20004390   Section    15364  usb_msg.o(.bss)
+    usb_tx_dat                               0x20004390   Data        5120  usb_msg.o(.bss)
+    usb_rx_dat                               0x20006b90   Data        5124  usb_msg.o(.bss)
+    .bss                                     0x20007f94   Section      128  usbtxrx.o(.bss)
+    .bss                                     0x20008014   Section       28  usb_init.o(.bss)
+    STACK                                    0x20008030   Section     4096  stm32f10x.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$P$D$K$B$S$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$ROPI$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    _printf_a                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_c                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_charcount                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_d                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_e                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_f                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_flags                            0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_dec                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_hex                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_g                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_i                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_int_dec                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_l                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ll                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lld                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lli                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llo                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llu                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llx                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_dec                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_hex                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_oct                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ls                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_mbtowc                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_n                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_o                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_p                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_percent                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_pre_padding                      0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_return_value                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_s                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_sizespec                         0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_str                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_signed                  0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_unsigned                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_u                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wctomb                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_widthprec                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_x                                0x00000000   Number         0  stubs.o ABSOLUTE
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    _scanf_longlong                           - Undefined Weak Reference
+    _scanf_real                               - Undefined Weak Reference
+    _scanf_string                             - Undefined Weak Reference
+    __Vectors_Size                           0x00000130   Number         0  stm32f10x.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  stm32f10x.o(RESET)
+    __Vectors_End                            0x08000130   Data           0  stm32f10x.o(RESET)
+    __main                                   0x08000131   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000131   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x08000135   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000139   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000139   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000139   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000139   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x08000141   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x08000141   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    __nop__delay                             0x08000145   Thumb Code    30  timer_drv.o(.emb_text)
+    __get_PSP                                0x08000165   Thumb Code     6  core_cm3.o(.emb_text)
+    __set_PSP                                0x0800016b   Thumb Code     6  core_cm3.o(.emb_text)
+    __get_MSP                                0x08000171   Thumb Code     6  core_cm3.o(.emb_text)
+    __set_MSP                                0x08000177   Thumb Code     6  core_cm3.o(.emb_text)
+    __REV16                                  0x0800017d   Thumb Code     4  core_cm3.o(.emb_text)
+    __REVSH                                  0x08000181   Thumb Code     4  core_cm3.o(.emb_text)
+    init_extern_system_reset                 0x08000185   Thumb Code    54  init.o(.text)
+    init_extern_system_get_lock_id           0x080001bb   Thumb Code    28  init.o(.text)
+    init_extern_burn_write_flash_data        0x080001d7   Thumb Code    62  init.o(.text)
+    init_extern_burn_read_flash_data         0x08000215   Thumb Code   222  init.o(.text)
+    init_extern_data_write_flash_data        0x080002f3   Thumb Code    64  init.o(.text)
+    init_extern_data_read_flash_data         0x08000333   Thumb Code   108  init.o(.text)
+    init_extern_system_init                  0x0800039f   Thumb Code  1260  init.o(.text)
+    HardFault_Handler                        0x0800094d   Thumb Code    88  main.o(.text)
+    main_extern_sprintf_software_ver         0x080009a5   Thumb Code    12  main.o(.text)
+    main                                     0x080009b1   Thumb Code    88  main.o(.text)
+    SystemInit_ExtMemCtl                     0x08000b7d   Thumb Code     2  stm32f10x.o(.text)
+    Reset_Handler                            0x08000b7f   Thumb Code    14  stm32f10x.o(.text)
+    ADC3_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    CAN1_RX1_IRQHandler                      0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    CAN1_SCE_IRQHandler                      0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel1_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel2_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel3_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel4_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel5_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel6_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA1_Channel7_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA2_Channel1_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA2_Channel2_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA2_Channel3_IRQHandler                 0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    DMA2_Channel4_5_IRQHandler               0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    EXTI2_IRQHandler                         0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    FLASH_IRQHandler                         0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    FSMC_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    I2C1_ER_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    I2C1_EV_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    I2C2_ER_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    I2C2_EV_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    PVD_IRQHandler                           0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    RCC_IRQHandler                           0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    RTCAlarm_IRQHandler                      0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    RTC_IRQHandler                           0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    SDIO_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    SPI1_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    SPI2_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    SPI3_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TAMPER_IRQHandler                        0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM1_BRK_IRQHandler                      0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM1_CC_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM1_TRG_COM_IRQHandler                  0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM1_UP_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM4_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM5_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM6_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM7_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM8_BRK_IRQHandler                      0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM8_CC_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM8_TRG_COM_IRQHandler                  0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    TIM8_UP_IRQHandler                       0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    USBWakeUp_IRQHandler                     0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    USB_HP_CAN1_TX_IRQHandler                0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    WWDG_IRQHandler                          0x08000b9f   Thumb Code     0  stm32f10x.o(.text)
+    at_cmd_extern_tx_string                  0x08000bad   Thumb Code    20  at_cmd_handle.o(.text)
+    at_cmd_extern_tx_cmd                     0x08000bc1   Thumb Code     4  at_cmd_handle.o(.text)
+    at_cmd_extern_reset_dev_state            0x08000bc5   Thumb Code     8  at_cmd_handle.o(.text)
+    at_cmd_extern_analysis_special_cmd_find  0x08000bcd   Thumb Code   266  at_cmd_handle.o(.text)
+    at_cmd_extern_analysis_uart_fifo         0x08000cd7   Thumb Code   134  at_cmd_handle.o(.text)
+    factory_crc                              0x08000d5d   Thumb Code    24  at_cmd_handle.o(.text)
+    at_cmd_extern_analysis_special_find_hex_cmd 0x08000d75   Thumb Code    64  at_cmd_handle.o(.text)
+    at_cmd_extern_analysis_uart_fifo_hex_cmd 0x08000db5   Thumb Code    96  at_cmd_handle.o(.text)
+    bouffalo_isp_extern_device_fail_burn     0x08000e15   Thumb Code   222  at_cmd_handle.o(.text)
+    at_cmd_extern_find_cmd_error             0x08000ef3   Thumb Code    32  at_cmd_handle.o(.text)
+    at_cmd_extern_find_cmd_time_out          0x08000f13   Thumb Code    32  at_cmd_handle.o(.text)
+    at_cmd_extern_read_dev_server_license_id 0x08000f33   Thumb Code   618  at_cmd_handle.o(.text)
+    at_cmd_extern_write_dev_send_data_info   0x0800119d   Thumb Code    90  at_cmd_handle.o(.text)
+    crc32                                    0x080011f7   Thumb Code    52  at_cmd_handle.o(.text)
+    at_cmd_extern_write_dev_server_license   0x0800122b   Thumb Code   394  at_cmd_handle.o(.text)
+    at_cmd_extern_check_license              0x080013b5   Thumb Code   272  at_cmd_handle.o(.text)
+    bouffalo_isp_extern_device_end_burn      0x080014c5   Thumb Code   620  at_cmd_handle.o(.text)
+    at_cmd_extern_into_factory_handle        0x08001731   Thumb Code    42  at_cmd_handle.o(.text)
+    at_cmd_extern_pkt_main_handle            0x0800175b   Thumb Code    62  at_cmd_handle.o(.text)
+    bouffalo_isp_extern_device_start_burn    0x08001799   Thumb Code   118  at_cmd_handle.o(.text)
+    uart_fifo_extern_rx_isr                  0x08001889   Thumb Code    68  at_uart_fifo_drv.o(.text)
+    uart_fifo_extern_clear_fifo              0x080018cd   Thumb Code    14  at_uart_fifo_drv.o(.text)
+    uart_fifo_extern_get_fifo_count          0x080018db   Thumb Code    24  at_uart_fifo_drv.o(.text)
+    uart_fifo_extern_get_rx_dat              0x080018f3   Thumb Code    56  at_uart_fifo_drv.o(.text)
+    inside_extern_flash_erase                0x08001931   Thumb Code    70  inside_flash_drv.o(.text)
+    inside_extern_flash_write                0x08001977   Thumb Code   134  inside_flash_drv.o(.text)
+    inside_extern_flash_read                 0x080019fd   Thumb Code    22  inside_flash_drv.o(.text)
+    protocol_extern_ccitt_crc16_calculation  0x08001a75   Thumb Code    38  protocol_crc16.o(.text)
+    protocol_extern_modbus_crc16_calculation 0x08001a9b   Thumb Code    40  protocol_crc16.o(.text)
+    StrGetLength                             0x08001acd   Thumb Code    20  str_handle.o(.text)
+    CmpString                                0x08001ae1   Thumb Code    24  str_handle.o(.text)
+    IsLetterChar                             0x08001af9   Thumb Code    26  str_handle.o(.text)
+    IsAscNumber                              0x08001b13   Thumb Code    16  str_handle.o(.text)
+    StrFindFirstIndex                        0x08001b23   Thumb Code    18  str_handle.o(.text)
+    StrFindFirstLetter                       0x08001b35   Thumb Code    30  str_handle.o(.text)
+    StrFindFirstNumber                       0x08001b53   Thumb Code    20  str_handle.o(.text)
+    StrFindSubString                         0x08001b67   Thumb Code    42  str_handle.o(.text)
+    StrGetSubString                          0x08001b91   Thumb Code    58  str_handle.o(.text)
+    StrGetSubUntil                           0x08001bcb   Thumb Code    44  str_handle.o(.text)
+    ConvStr2Int                              0x08001bf7   Thumb Code    46  str_handle.o(.text)
+    ConvStr2Float                            0x08001c25   Thumb Code   116  str_handle.o(.text)
+    conv_str_to_double                       0x08001c99   Thumb Code   216  str_handle.o(.text)
+    ConvHex2Int                              0x08001d71   Thumb Code    58  str_handle.o(.text)
+    ConvStr2IP                               0x08001dab   Thumb Code    98  str_handle.o(.text)
+    Asc2Int                                  0x08001e0d   Thumb Code    14  str_handle.o(.text)
+    Hex2Asc                                  0x08001e1b   Thumb Code    16  str_handle.o(.text)
+    ConvBcd2Int                              0x08001e2b   Thumb Code    34  str_handle.o(.text)
+    SysNullString                            0x08001e4d   Thumb Code     8  str_handle.o(.text)
+    check_sum_for_buf                        0x08001e55   Thumb Code    24  str_handle.o(.text)
+    gpio_extern_system_driver_init           0x08001e75   Thumb Code   178  gpio_drv.o(.text)
+    gpio_extern_led_system_flash             0x08001f27   Thumb Code    28  gpio_drv.o(.text)
+    NMI_Handler                              0x08001f61   Thumb Code     2  stm32f10x_it.o(.text)
+    MemManage_Handler                        0x08001f63   Thumb Code     2  stm32f10x_it.o(.text)
+    BusFault_Handler                         0x08001f65   Thumb Code     2  stm32f10x_it.o(.text)
+    UsageFault_Handler                       0x08001f67   Thumb Code     2  stm32f10x_it.o(.text)
+    SVC_Handler                              0x08001f69   Thumb Code     2  stm32f10x_it.o(.text)
+    DebugMon_Handler                         0x08001f6b   Thumb Code     2  stm32f10x_it.o(.text)
+    PendSV_Handler                           0x08001f6d   Thumb Code     2  stm32f10x_it.o(.text)
+    SysTick_Handler                          0x08001f6f   Thumb Code     4  stm32f10x_it.o(.text)
+    ADC1_2_IRQHandler                        0x08001f73   Thumb Code     2  stm32f10x_it.o(.text)
+    USB_LP_CAN1_RX0_IRQHandler               0x08001f75   Thumb Code     4  stm32f10x_it.o(.text)
+    USART1_IRQHandler                        0x08001f79   Thumb Code     4  stm32f10x_it.o(.text)
+    USART2_IRQHandler                        0x08001f7d   Thumb Code     4  stm32f10x_it.o(.text)
+    USART3_IRQHandler                        0x08001f81   Thumb Code     2  stm32f10x_it.o(.text)
+    UART4_IRQHandler                         0x08001f83   Thumb Code     2  stm32f10x_it.o(.text)
+    UART5_IRQHandler                         0x08001f85   Thumb Code     2  stm32f10x_it.o(.text)
+    TIM2_IRQHandler                          0x08001f87   Thumb Code     2  stm32f10x_it.o(.text)
+    TIM3_IRQHandler                          0x08001f89   Thumb Code    38  stm32f10x_it.o(.text)
+    EXTI0_IRQHandler                         0x08001faf   Thumb Code     2  stm32f10x_it.o(.text)
+    EXTI1_IRQHandler                         0x08001fb1   Thumb Code     2  stm32f10x_it.o(.text)
+    EXTI3_IRQHandler                         0x08001fb3   Thumb Code     2  stm32f10x_it.o(.text)
+    EXTI4_IRQHandler                         0x08001fb5   Thumb Code     2  stm32f10x_it.o(.text)
+    EXTI9_5_IRQHandler                       0x08001fb7   Thumb Code     2  stm32f10x_it.o(.text)
+    EXTI15_10_IRQHandler                     0x08001fb9   Thumb Code     2  stm32f10x_it.o(.text)
+    TIM3_Int_Init                            0x08001fc5   Thumb Code    52  timer_drv.o(.text)
+    us_nop_delay                             0x08001ff9   Thumb Code    22  timer_drv.o(.text)
+    ms_nop_delay                             0x0800200f   Thumb Code    22  timer_drv.o(.text)
+    time_extern_system_get_now_time          0x08002025   Thumb Code    14  timer_drv.o(.text)
+    time_extern_system_set_now_time          0x08002033   Thumb Code    10  timer_drv.o(.text)
+    init_extern_system_time_tick_init        0x0800203d   Thumb Code    60  timer_drv.o(.text)
+    init_IRQ_time_tick_handle                0x08002079   Thumb Code    88  timer_drv.o(.text)
+    uart_extern_usart_periph_clock_init      0x0800214d   Thumb Code    30  uart_drv.o(.text)
+    uart_extern_burn_and_at_uart_init        0x0800216b   Thumb Code   100  uart_drv.o(.text)
+    uart_extern_burn_and_at_uart_close       0x080021cf   Thumb Code    72  uart_drv.o(.text)
+    uart_IRQ_interrupt_burn_and_at_uart_handle 0x08002217   Thumb Code    72  uart_drv.o(.text)
+    uart_extern_burn_and_at_uart_tx_buf      0x0800225f   Thumb Code    44  uart_drv.o(.text)
+    uart_extern_external_at_uart_init        0x0800228b   Thumb Code    98  uart_drv.o(.text)
+    uart_IRQ_interrupt_external_at_uart_handle 0x080022ed   Thumb Code    88  uart_drv.o(.text)
+    uart_extern_external_at_uart_tx_buf      0x08002345   Thumb Code    46  uart_drv.o(.text)
+    uart_extern_debug_uart_init              0x08002373   Thumb Code    44  uart_drv.o(.text)
+    spi1_extern_spi1_init                    0x080023b9   Thumb Code    84  spi_drv.o(.text)
+    spi1_extern_trans_data                   0x0800240d   Thumb Code    96  spi_drv.o(.text)
+    spi1_rw_buffer                           0x0800246d   Thumb Code    36  spi_drv.o(.text)
+    spi1_write_buf                           0x08002491   Thumb Code    46  spi_drv.o(.text)
+    spi2_extern_spi2_init                    0x080024bf   Thumb Code    82  spi_drv.o(.text)
+    spi2_extern_trans_data                   0x08002511   Thumb Code    42  spi_drv.o(.text)
+    spi2_rw_buffer                           0x0800253b   Thumb Code    36  spi_drv.o(.text)
+    spi2_write_buf                           0x0800255f   Thumb Code    46  spi_drv.o(.text)
+    spi3_extern_spi3_init                    0x0800258d   Thumb Code    84  spi_drv.o(.text)
+    spi3_extern_spi3_close                   0x080025e1   Thumb Code    32  spi_drv.o(.text)
+    spi3_extern_trans_data                   0x08002601   Thumb Code    94  spi_drv.o(.text)
+    spi3_rw_buffer                           0x0800265f   Thumb Code    36  spi_drv.o(.text)
+    spi3_write_buf                           0x08002683   Thumb Code    46  spi_drv.o(.text)
+    generic_key_extern_init                  0x080026bd   Thumb Code    50  generic_key.o(.text)
+    generic_key_extern_timer_1ms_handle      0x080026ef   Thumb Code   122  generic_key.o(.text)
+    generic_key_static_key_short_down_handle 0x08002769   Thumb Code    22  generic_key.o(.text)
+    generic_key_static_key_long_down_handle  0x0800277f   Thumb Code     2  generic_key.o(.text)
+    generic_key_extern_monitor_handle        0x08002781   Thumb Code   158  generic_key.o(.text)
+    iap_dfu_extern_guide_program_state_iap_replace 0x08002875   Thumb Code    86  iap_dfu_guide.o(.text)
+    iap_dfu_extern_updata_app_firmware_check 0x080028cb   Thumb Code    70  iap_dfu_guide.o(.text)
+    iap_dfu_extern_guide_program_inside_flash 0x08002911   Thumb Code   170  iap_dfu_guide.o(.text)
+    iap_dfu_extern_guide_program_space_updata 0x080029bb   Thumb Code    30  iap_dfu_guide.o(.text)
+    iap_dfu_extern_inspect_addr_has_fw       0x080029d9   Thumb Code    52  iap_dfu_guide.o(.text)
+    iap_dfu_extern_inspect_mcu_fw_updata     0x08002a0d   Thumb Code    66  iap_dfu_guide.o(.text)
+    iap_msg_extern_upgrade_info_init         0x08002c8d   Thumb Code    46  iap_dfu_msg.o(.text)
+    iap_msg_extern_updata_iap_firmware_check 0x08002cbb   Thumb Code    68  iap_dfu_msg.o(.text)
+    iap_msg_extern_upgrade_dev_info          0x08002cff   Thumb Code   212  iap_dfu_msg.o(.text)
+    iap_msg_extern_upgrade_start_up          0x08002dd3   Thumb Code   174  iap_dfu_msg.o(.text)
+    iap_msg_extern_upgrade_write_data        0x08002e81   Thumb Code   266  iap_dfu_msg.o(.text)
+    iap_msg_extern_upgrade_complete_end      0x08002f8b   Thumb Code   178  iap_dfu_msg.o(.text)
+    iap_msg_extern_package_handle            0x0800303d   Thumb Code  1104  iap_dfu_msg.o(.text)
+    SystemInit                               0x08003531   Thumb Code    48  system_stm32f10x.o(.text)
+    NVIC_PriorityGroupConfig                 0x08003571   Thumb Code    10  misc.o(.text)
+    NVIC_Init                                0x0800357b   Thumb Code    90  misc.o(.text)
+    NVIC_SetVectorTable                      0x080035d5   Thumb Code    14  misc.o(.text)
+    NVIC_SystemLPConfig                      0x080035e3   Thumb Code    20  misc.o(.text)
+    SysTick_CLKSourceConfig                  0x080035f7   Thumb Code    24  misc.o(.text)
+    FLASH_SetLatency                         0x08003621   Thumb Code    14  stm32f10x_flash.o(.text)
+    FLASH_HalfCycleAccessCmd                 0x0800362f   Thumb Code    18  stm32f10x_flash.o(.text)
+    FLASH_PrefetchBufferCmd                  0x08003641   Thumb Code    18  stm32f10x_flash.o(.text)
+    FLASH_Unlock                             0x08003653   Thumb Code    12  stm32f10x_flash.o(.text)
+    FLASH_Lock                               0x0800365f   Thumb Code    12  stm32f10x_flash.o(.text)
+    FLASH_GetStatus                          0x0800366b   Thumb Code    34  stm32f10x_flash.o(.text)
+    FLASH_WaitForLastOperation               0x0800368d   Thumb Code    46  stm32f10x_flash.o(.text)
+    FLASH_ErasePage                          0x080036bb   Thumb Code    60  stm32f10x_flash.o(.text)
+    FLASH_EraseAllPages                      0x080036f7   Thumb Code    56  stm32f10x_flash.o(.text)
+    FLASH_EraseOptionBytes                   0x0800372f   Thumb Code    98  stm32f10x_flash.o(.text)
+    FLASH_ProgramWord                        0x08003791   Thumb Code    64  stm32f10x_flash.o(.text)
+    FLASH_ProgramHalfWord                    0x080037d1   Thumb Code    50  stm32f10x_flash.o(.text)
+    FLASH_ProgramOptionByteData              0x08003803   Thumb Code    58  stm32f10x_flash.o(.text)
+    FLASH_EnableWriteProtection              0x0800383d   Thumb Code   142  stm32f10x_flash.o(.text)
+    FLASH_ReadOutProtection                  0x080038cb   Thumb Code   118  stm32f10x_flash.o(.text)
+    FLASH_UserOptionByteConfig               0x08003941   Thumb Code    72  stm32f10x_flash.o(.text)
+    FLASH_GetUserOptionByte                  0x08003989   Thumb Code     8  stm32f10x_flash.o(.text)
+    FLASH_GetWriteProtectionOptionByte       0x08003991   Thumb Code     6  stm32f10x_flash.o(.text)
+    FLASH_GetReadOutProtectionStatus         0x08003997   Thumb Code    14  stm32f10x_flash.o(.text)
+    FLASH_GetPrefetchBufferStatus            0x080039a5   Thumb Code    14  stm32f10x_flash.o(.text)
+    FLASH_ITConfig                           0x080039b3   Thumb Code    18  stm32f10x_flash.o(.text)
+    FLASH_GetFlagStatus                      0x080039c5   Thumb Code    28  stm32f10x_flash.o(.text)
+    FLASH_ClearFlag                          0x080039e1   Thumb Code     6  stm32f10x_flash.o(.text)
+    GPIO_DeInit                              0x080039f9   Thumb Code   152  stm32f10x_gpio.o(.text)
+    GPIO_AFIODeInit                          0x08003a91   Thumb Code    22  stm32f10x_gpio.o(.text)
+    GPIO_Init                                0x08003aa7   Thumb Code   156  stm32f10x_gpio.o(.text)
+    GPIO_StructInit                          0x08003b43   Thumb Code    16  stm32f10x_gpio.o(.text)
+    GPIO_ReadInputDataBit                    0x08003b53   Thumb Code    14  stm32f10x_gpio.o(.text)
+    GPIO_ReadInputData                       0x08003b61   Thumb Code     6  stm32f10x_gpio.o(.text)
+    GPIO_ReadOutputDataBit                   0x08003b67   Thumb Code    14  stm32f10x_gpio.o(.text)
+    GPIO_ReadOutputData                      0x08003b75   Thumb Code     6  stm32f10x_gpio.o(.text)
+    GPIO_SetBits                             0x08003b7b   Thumb Code     4  stm32f10x_gpio.o(.text)
+    GPIO_ResetBits                           0x08003b7f   Thumb Code     4  stm32f10x_gpio.o(.text)
+    GPIO_WriteBit                            0x08003b83   Thumb Code    10  stm32f10x_gpio.o(.text)
+    GPIO_Write                               0x08003b8d   Thumb Code     4  stm32f10x_gpio.o(.text)
+    GPIO_PinLockConfig                       0x08003b91   Thumb Code    16  stm32f10x_gpio.o(.text)
+    GPIO_EventOutputConfig                   0x08003ba1   Thumb Code    22  stm32f10x_gpio.o(.text)
+    GPIO_EventOutputCmd                      0x08003bb7   Thumb Code     6  stm32f10x_gpio.o(.text)
+    GPIO_PinRemapConfig                      0x08003bbd   Thumb Code    66  stm32f10x_gpio.o(.text)
+    GPIO_EXTILineConfig                      0x08003bff   Thumb Code    34  stm32f10x_gpio.o(.text)
+    RCC_DeInit                               0x08003c31   Thumb Code    48  stm32f10x_rcc.o(.text)
+    RCC_HSEConfig                            0x08003c61   Thumb Code    48  stm32f10x_rcc.o(.text)
+    RCC_GetFlagStatus                        0x08003c91   Thumb Code    44  stm32f10x_rcc.o(.text)
+    RCC_WaitForHSEStartUp                    0x08003cbd   Thumb Code    42  stm32f10x_rcc.o(.text)
+    RCC_AdjustHSICalibrationValue            0x08003ce7   Thumb Code    16  stm32f10x_rcc.o(.text)
+    RCC_HSICmd                               0x08003cf7   Thumb Code     6  stm32f10x_rcc.o(.text)
+    RCC_PLLConfig                            0x08003cfd   Thumb Code    16  stm32f10x_rcc.o(.text)
+    RCC_PLLCmd                               0x08003d0d   Thumb Code     6  stm32f10x_rcc.o(.text)
+    RCC_SYSCLKConfig                         0x08003d13   Thumb Code    14  stm32f10x_rcc.o(.text)
+    RCC_GetSYSCLKSource                      0x08003d21   Thumb Code    10  stm32f10x_rcc.o(.text)
+    RCC_HCLKConfig                           0x08003d2b   Thumb Code    14  stm32f10x_rcc.o(.text)
+    RCC_PCLK1Config                          0x08003d39   Thumb Code    14  stm32f10x_rcc.o(.text)
+    RCC_PCLK2Config                          0x08003d47   Thumb Code    16  stm32f10x_rcc.o(.text)
+    RCC_ITConfig                             0x08003d57   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_USBCLKConfig                         0x08003d69   Thumb Code     8  stm32f10x_rcc.o(.text)
+    RCC_ADCCLKConfig                         0x08003d71   Thumb Code    14  stm32f10x_rcc.o(.text)
+    RCC_LSEConfig                            0x08003d7f   Thumb Code    28  stm32f10x_rcc.o(.text)
+    RCC_LSICmd                               0x08003d9b   Thumb Code     6  stm32f10x_rcc.o(.text)
+    RCC_RTCCLKConfig                         0x08003da1   Thumb Code    10  stm32f10x_rcc.o(.text)
+    RCC_RTCCLKCmd                            0x08003dab   Thumb Code     8  stm32f10x_rcc.o(.text)
+    RCC_GetClocksFreq                        0x08003db3   Thumb Code   136  stm32f10x_rcc.o(.text)
+    RCC_AHBPeriphClockCmd                    0x08003e3b   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_APB2PeriphClockCmd                   0x08003e4d   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_APB1PeriphClockCmd                   0x08003e5f   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_APB2PeriphResetCmd                   0x08003e71   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_APB1PeriphResetCmd                   0x08003e83   Thumb Code    18  stm32f10x_rcc.o(.text)
+    RCC_BackupResetCmd                       0x08003e95   Thumb Code     8  stm32f10x_rcc.o(.text)
+    RCC_ClockSecuritySystemCmd               0x08003e9d   Thumb Code     6  stm32f10x_rcc.o(.text)
+    RCC_MCOConfig                            0x08003ea3   Thumb Code     6  stm32f10x_rcc.o(.text)
+    RCC_ClearFlag                            0x08003ea9   Thumb Code    12  stm32f10x_rcc.o(.text)
+    RCC_GetITStatus                          0x08003eb5   Thumb Code    16  stm32f10x_rcc.o(.text)
+    RCC_ClearITPendingBit                    0x08003ec5   Thumb Code     6  stm32f10x_rcc.o(.text)
+    SPI_I2S_DeInit                           0x08003ef1   Thumb Code    72  stm32f10x_spi.o(.text)
+    SPI_Init                                 0x08003f39   Thumb Code    56  stm32f10x_spi.o(.text)
+    I2S_Init                                 0x08003f71   Thumb Code   162  stm32f10x_spi.o(.text)
+    SPI_StructInit                           0x08004013   Thumb Code    24  stm32f10x_spi.o(.text)
+    I2S_StructInit                           0x0800402b   Thumb Code    18  stm32f10x_spi.o(.text)
+    SPI_Cmd                                  0x0800403d   Thumb Code    20  stm32f10x_spi.o(.text)
+    I2S_Cmd                                  0x08004051   Thumb Code    20  stm32f10x_spi.o(.text)
+    SPI_I2S_ITConfig                         0x08004065   Thumb Code    24  stm32f10x_spi.o(.text)
+    SPI_I2S_DMACmd                           0x0800407d   Thumb Code    16  stm32f10x_spi.o(.text)
+    SPI_I2S_SendData                         0x0800408d   Thumb Code     4  stm32f10x_spi.o(.text)
+    SPI_I2S_ReceiveData                      0x08004091   Thumb Code     4  stm32f10x_spi.o(.text)
+    SPI_NSSInternalSoftwareConfig            0x08004095   Thumb Code    24  stm32f10x_spi.o(.text)
+    SPI_SSOutputCmd                          0x080040ad   Thumb Code    20  stm32f10x_spi.o(.text)
+    SPI_DataSizeConfig                       0x080040c1   Thumb Code    16  stm32f10x_spi.o(.text)
+    SPI_TransmitCRC                          0x080040d1   Thumb Code    10  stm32f10x_spi.o(.text)
+    SPI_CalculateCRC                         0x080040db   Thumb Code    20  stm32f10x_spi.o(.text)
+    SPI_GetCRC                               0x080040ef   Thumb Code    12  stm32f10x_spi.o(.text)
+    SPI_GetCRCPolynomial                     0x080040fb   Thumb Code     4  stm32f10x_spi.o(.text)
+    SPI_BiDirectionalLineConfig              0x080040ff   Thumb Code    22  stm32f10x_spi.o(.text)
+    SPI_I2S_GetFlagStatus                    0x08004115   Thumb Code    14  stm32f10x_spi.o(.text)
+    SPI_I2S_ClearFlag                        0x08004123   Thumb Code     6  stm32f10x_spi.o(.text)
+    SPI_I2S_GetITStatus                      0x08004129   Thumb Code    42  stm32f10x_spi.o(.text)
+    SPI_I2S_ClearITPendingBit                0x08004153   Thumb Code    14  stm32f10x_spi.o(.text)
+    TIM_DeInit                               0x08004165   Thumb Code   170  stm32f10x_tim.o(.text)
+    TIM_TimeBaseInit                         0x0800420f   Thumb Code    50  stm32f10x_tim.o(.text)
+    TIM_OC1Init                              0x08004241   Thumb Code    88  stm32f10x_tim.o(.text)
+    TIM_OC2Init                              0x08004299   Thumb Code   120  stm32f10x_tim.o(.text)
+    TIM_OC3Init                              0x08004311   Thumb Code   116  stm32f10x_tim.o(.text)
+    TIM_OC4Init                              0x08004385   Thumb Code    90  stm32f10x_tim.o(.text)
+    TIM_SetIC4Prescaler                      0x080043df   Thumb Code    24  stm32f10x_tim.o(.text)
+    TIM_SetIC3Prescaler                      0x080043f7   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_SetIC2Prescaler                      0x08004407   Thumb Code    24  stm32f10x_tim.o(.text)
+    TIM_SetIC1Prescaler                      0x08004455   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_ICInit                               0x08004465   Thumb Code   160  stm32f10x_tim.o(.text)
+    TIM_PWMIConfig                           0x08004505   Thumb Code   122  stm32f10x_tim.o(.text)
+    TIM_BDTRConfig                           0x0800457f   Thumb Code    34  stm32f10x_tim.o(.text)
+    TIM_TimeBaseStructInit                   0x080045a1   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_OCStructInit                         0x080045b3   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_ICStructInit                         0x080045c7   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_BDTRStructInit                       0x080045d7   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_Cmd                                  0x080045e9   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_CtrlPWMOutputs                       0x080045ff   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_ITConfig                             0x08004615   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_GenerateEvent                        0x08004625   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_DMAConfig                            0x08004629   Thumb Code     8  stm32f10x_tim.o(.text)
+    TIM_DMACmd                               0x08004631   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_InternalClockConfig                  0x08004641   Thumb Code    10  stm32f10x_tim.o(.text)
+    TIM_SelectInputTrigger                   0x0800464b   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_ITRxExternalClockConfig              0x08004657   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_TIxExternalClockConfig               0x08004669   Thumb Code    46  stm32f10x_tim.o(.text)
+    TIM_ETRConfig                            0x08004697   Thumb Code    24  stm32f10x_tim.o(.text)
+    TIM_ETRClockMode1Config                  0x080046af   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_ETRClockMode2Config                  0x080046c1   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_PrescalerConfig                      0x080046d3   Thumb Code     6  stm32f10x_tim.o(.text)
+    TIM_CounterModeConfig                    0x080046d9   Thumb Code    14  stm32f10x_tim.o(.text)
+    TIM_EncoderInterfaceConfig               0x080046e7   Thumb Code    50  stm32f10x_tim.o(.text)
+    TIM_ForcedOC1Config                      0x08004719   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_ForcedOC2Config                      0x08004725   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_ForcedOC3Config                      0x08004739   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_ForcedOC4Config                      0x08004745   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_ARRPreloadConfig                     0x08004759   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_SelectCOM                            0x0800476f   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_SelectCCDMA                          0x08004783   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_CCPreloadControl                     0x08004797   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC1PreloadConfig                     0x080047ab   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC2PreloadConfig                     0x080047b7   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC3PreloadConfig                     0x080047cb   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC4PreloadConfig                     0x080047d7   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC1FastConfig                        0x080047eb   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC2FastConfig                        0x080047f7   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC3FastConfig                        0x0800480b   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC4FastConfig                        0x08004817   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_ClearOC1Ref                          0x0800482b   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_ClearOC2Ref                          0x08004837   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_ClearOC3Ref                          0x0800484b   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_ClearOC4Ref                          0x08004857   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC1PolarityConfig                    0x0800486b   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC1NPolarityConfig                   0x08004877   Thumb Code    12  stm32f10x_tim.o(.text)
+    TIM_OC2PolarityConfig                    0x08004883   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC2NPolarityConfig                   0x08004897   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC3PolarityConfig                    0x080048ab   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC3NPolarityConfig                   0x080048bf   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_OC4PolarityConfig                    0x080048d3   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_CCxCmd                               0x080048e7   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_CCxNCmd                              0x080048fd   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_SelectOCxM                           0x08004913   Thumb Code    70  stm32f10x_tim.o(.text)
+    TIM_UpdateDisableConfig                  0x08004959   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_UpdateRequestConfig                  0x0800496f   Thumb Code    22  stm32f10x_tim.o(.text)
+    TIM_SelectHallSensor                     0x08004985   Thumb Code    20  stm32f10x_tim.o(.text)
+    TIM_SelectOnePulseMode                   0x08004999   Thumb Code    18  stm32f10x_tim.o(.text)
+    TIM_SelectOutputTrigger                  0x080049ab   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_SelectSlaveMode                      0x080049bb   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_SelectMasterSlaveMode                0x080049cb   Thumb Code    16  stm32f10x_tim.o(.text)
+    TIM_SetCounter                           0x080049db   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_SetAutoreload                        0x080049df   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_SetCompare1                          0x080049e3   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_SetCompare2                          0x080049e7   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_SetCompare3                          0x080049eb   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_SetCompare4                          0x080049ef   Thumb Code     6  stm32f10x_tim.o(.text)
+    TIM_SetClockDivision                     0x080049f5   Thumb Code    14  stm32f10x_tim.o(.text)
+    TIM_GetCapture1                          0x08004a03   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_GetCapture2                          0x08004a07   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_GetCapture3                          0x08004a0b   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_GetCapture4                          0x08004a0f   Thumb Code     6  stm32f10x_tim.o(.text)
+    TIM_GetCounter                           0x08004a15   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_GetPrescaler                         0x08004a19   Thumb Code     4  stm32f10x_tim.o(.text)
+    TIM_GetFlagStatus                        0x08004a1d   Thumb Code    14  stm32f10x_tim.o(.text)
+    TIM_ClearFlag                            0x08004a2b   Thumb Code     6  stm32f10x_tim.o(.text)
+    TIM_GetITStatus                          0x08004a31   Thumb Code    24  stm32f10x_tim.o(.text)
+    TIM_ClearITPendingBit                    0x08004a49   Thumb Code     6  stm32f10x_tim.o(.text)
+    USART_DeInit                             0x08004a7d   Thumb Code    98  stm32f10x_usart.o(.text)
+    USART_Init                               0x08004adf   Thumb Code   134  stm32f10x_usart.o(.text)
+    USART_StructInit                         0x08004b65   Thumb Code    22  stm32f10x_usart.o(.text)
+    USART_ClockInit                          0x08004b7b   Thumb Code    30  stm32f10x_usart.o(.text)
+    USART_ClockStructInit                    0x08004b99   Thumb Code    12  stm32f10x_usart.o(.text)
+    USART_Cmd                                0x08004ba5   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_ITConfig                           0x08004bb9   Thumb Code    48  stm32f10x_usart.o(.text)
+    USART_DMACmd                             0x08004be9   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_SetAddress                         0x08004bf9   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_WakeUpConfig                       0x08004c09   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_ReceiverWakeUpCmd                  0x08004c19   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_LINBreakDetectLengthConfig         0x08004c2d   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_LINCmd                             0x08004c3d   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_SendData                           0x08004c51   Thumb Code     8  stm32f10x_usart.o(.text)
+    USART_ReceiveData                        0x08004c59   Thumb Code     8  stm32f10x_usart.o(.text)
+    USART_SendBreak                          0x08004c61   Thumb Code    10  stm32f10x_usart.o(.text)
+    USART_SetGuardTime                       0x08004c6b   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_SetPrescaler                       0x08004c7b   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_SmartCardCmd                       0x08004c8b   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_SmartCardNACKCmd                   0x08004c9f   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_HalfDuplexCmd                      0x08004cb3   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_IrDAConfig                         0x08004cc7   Thumb Code    16  stm32f10x_usart.o(.text)
+    USART_IrDACmd                            0x08004cd7   Thumb Code    20  stm32f10x_usart.o(.text)
+    USART_GetFlagStatus                      0x08004ceb   Thumb Code    14  stm32f10x_usart.o(.text)
+    USART_ClearFlag                          0x08004cf9   Thumb Code     6  stm32f10x_usart.o(.text)
+    USART_GetITStatus                        0x08004cff   Thumb Code    62  stm32f10x_usart.o(.text)
+    USART_ClearITPendingBit                  0x08004d3d   Thumb Code    12  stm32f10x_usart.o(.text)
+    isp_cmd_extern_tx_string                 0x08004d55   Thumb Code    20  isp_cmd_handle.o(.text)
+    isp_cmd_extern_tx_cmd                    0x08004d69   Thumb Code     4  isp_cmd_handle.o(.text)
+    isp_cmd_extern_clear_g_isp_analysis      0x08004d6d   Thumb Code    10  isp_cmd_handle.o(.text)
+    isp_bootload_extern_find_cmd_error       0x08004d77   Thumb Code    30  isp_cmd_handle.o(.text)
+    isp_bootload_extern_find_cmd_time_out    0x08004d95   Thumb Code    30  isp_cmd_handle.o(.text)
+    precise_delay_ms                         0x08004db3   Thumb Code    20  isp_cmd_handle.o(.text)
+    isp_cmd_extern_start_burn                0x08004dc7   Thumb Code   308  isp_cmd_handle.o(.text)
+    isp_cmd_extern_pkt_main_handle           0x08004efb   Thumb Code    86  isp_cmd_handle.o(.text)
+    burn_storage_flash_extern_spi_read_write_byte 0x080050ed   Thumb Code    22  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_read_sr   0x08005103   Thumb Code    38  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write_sr  0x08005129   Thumb Code    38  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write_enable 0x0800514f   Thumb Code    30  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write_disable 0x0800516d   Thumb Code    30  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_wait_busy 0x0800518b   Thumb Code    12  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_chip_read_id 0x08005197   Thumb Code    70  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_read      0x080051dd   Thumb Code    94  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write_page 0x0800523b   Thumb Code    98  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write_no_check 0x0800529d   Thumb Code    62  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_erase_sector 0x080052db   Thumb Code    74  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_write     0x08005325   Thumb Code   158  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_erase_chip 0x080053c3   Thumb Code    40  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_file_check     0x080053eb   Thumb Code    78  burn_storage_flash_w25q.o(.text)
+    burn_storage_flash_extern_w25q_init      0x08005439   Thumb Code    72  burn_storage_flash_w25q.o(.text)
+    data_info_sha25_cal                      0x0800553d   Thumb Code   600  data_info_file.o(.text)
+    data_info_file_extern_setting_specified_param 0x08005795   Thumb Code   114  data_info_file.o(.text)
+    data_info_file_extern_read_one_page_info 0x08005807   Thumb Code   664  data_info_file.o(.text)
+    data_info_file_extern_get_valid_data_info 0x08005a9f   Thumb Code   234  data_info_file.o(.text)
+    data_info_file_extern_read_one_data_info 0x08005b89   Thumb Code   116  data_info_file.o(.text)
+    data_info_file_extern_read_one_data_for_json 0x08005bfd   Thumb Code   138  data_info_file.o(.text)
+    data_info_file_extern_data_info_boot_record 0x08005c87   Thumb Code  1006  data_info_file.o(.text)
+    data_info_file_extern_read_init          0x08006075   Thumb Code   104  data_info_file.o(.text)
+    data_storage_flash_extern_spi_read_write_byte 0x080060e5   Thumb Code    26  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_read_sr   0x080060ff   Thumb Code    50  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write_sr  0x08006131   Thumb Code    50  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write_enable 0x08006163   Thumb Code    42  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write_disable 0x0800618d   Thumb Code    42  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_wait_busy 0x080061b7   Thumb Code    12  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_chip_read_id 0x080061c3   Thumb Code    82  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_read      0x08006215   Thumb Code   110  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write_page 0x08006283   Thumb Code   114  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write_no_check 0x080062f5   Thumb Code    62  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_erase_sector 0x08006333   Thumb Code    86  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_write     0x08006389   Thumb Code   152  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_erase_chip 0x08006421   Thumb Code    52  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_file_check     0x08006455   Thumb Code    82  data_storage_flash_w25q.o(.text)
+    data_storage_flash_extern_w25q_init      0x080064a7   Thumb Code   136  data_storage_flash_w25q.o(.text)
+    fputc                                    0x08006599   Thumb Code    30  trace_debug.o(.text)
+    Set_USBClock                             0x080065bd   Thumb Code    20  usb_drv.o(.text)
+    Enter_LowPowerMode                       0x080065d1   Thumb Code     8  usb_drv.o(.text)
+    Leave_LowPowerMode                       0x080065d9   Thumb Code    18  usb_drv.o(.text)
+    USB_Interrupts_Config                    0x080065eb   Thumb Code    40  usb_drv.o(.text)
+    USB_Cable_Config                         0x08006613   Thumb Code    20  usb_drv.o(.text)
+    USB_To_USART_Send_Data                   0x08006627   Thumb Code     2  usb_drv.o(.text)
+    Handle_USBAsynchXfer                     0x08006629   Thumb Code     2  usb_drv.o(.text)
+    USART_To_USB_Send_Data                   0x0800662b   Thumb Code     2  usb_drv.o(.text)
+    Get_SerialNum                            0x08006665   Thumb Code    30  usb_drv.o(.text)
+    CDCDSerialDriver_Write                   0x08006683   Thumb Code    86  usb_drv.o(.text)
+    CDCDSerialDriver_Read                    0x080066d9   Thumb Code    46  usb_drv.o(.text)
+    InitUsb                                  0x08006707   Thumb Code    38  usb_drv.o(.text)
+    UsbConnect                               0x0800672d   Thumb Code    18  usb_drv.o(.text)
+    UsbDisConnect                            0x0800673f   Thumb Code    58  usb_drv.o(.text)
+    IsUsbConnected                           0x08006779   Thumb Code    20  usb_drv.o(.text)
+    IsUsbConfigured                          0x0800678d   Thumb Code    16  usb_drv.o(.text)
+    usb_msg_static_send_conv_dat_by_usb      0x080067f5   Thumb Code    92  usb_msg.o(.text)
+    usb_msg_extern_send_pkt_by_usb           0x08006851   Thumb Code    46  usb_msg.o(.text)
+    usb_msg_extern_pkt_crc_error             0x0800687f   Thumb Code    20  usb_msg.o(.text)
+    usb_extern_msg_check                     0x08006893   Thumb Code    78  usb_msg.o(.text)
+    usb_msg_extern_pkt_unknow_cmd            0x080068e1   Thumb Code    18  usb_msg.o(.text)
+    usb_msg_extern_data_flash_erase          0x080068f3   Thumb Code    72  usb_msg.o(.text)
+    usb_msg_extern_datafile_read_end         0x0800693b   Thumb Code   112  usb_msg.o(.text)
+    usb_msg_extern_datafile_read_data        0x080069ab   Thumb Code   206  usb_msg.o(.text)
+    usb_msg_extern_datafile_read_start       0x08006a79   Thumb Code   152  usb_msg.o(.text)
+    usb_msg_extern_datafile_write_end        0x08006b11   Thumb Code   192  usb_msg.o(.text)
+    usb_msg_extern_datafile_write_data       0x08006bd1   Thumb Code   744  usb_msg.o(.text)
+    usb_msg_extern_datafile_write_start      0x08006eb9   Thumb Code   190  usb_msg.o(.text)
+    usb_msg_extern_burn_flash_erase          0x08006f77   Thumb Code    70  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_read_end          0x08006fbd   Thumb Code    90  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_read_data         0x08007017   Thumb Code   206  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_read_start        0x080070e5   Thumb Code   160  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_write_end         0x08007185   Thumb Code   744  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_write_data        0x0800746d   Thumb Code   208  usb_msg.o(.text)
+    usb_msg_extern_burn_fw_write_start       0x0800753d   Thumb Code   376  usb_msg.o(.text)
+    usb_msg_static_device_find               0x080076b5   Thumb Code   130  usb_msg.o(.text)
+    usb_msg_extern_pkt_handle                0x08007737   Thumb Code   964  usb_msg.o(.text)
+    usb_extern_get_debug_msg_pkt             0x08007afb   Thumb Code   154  usb_msg.o(.text)
+    usb_extern_start_connect_init            0x08007c99   Thumb Code    18  usbtxrx.o(.text)
+    UsbDataReceived                          0x08007cab   Thumb Code    24  usbtxrx.o(.text)
+    UsbStartReceive                          0x08007cc3   Thumb Code    40  usbtxrx.o(.text)
+    UsbGetReceivedData                       0x08007ceb   Thumb Code    50  usbtxrx.o(.text)
+    usb_charge_state_rx_tx_handle            0x08007d1d   Thumb Code   106  usbtxrx.o(.text)
+    UsbTransFinished                         0x08007d87   Thumb Code     8  usbtxrx.o(.text)
+    usb_extern_txrx_send_buf                 0x08007d8f   Thumb Code    46  usbtxrx.o(.text)
+    Standard_GetConfiguration                0x08007dc9   Thumb Code    30  usb_core.o(.text)
+    Standard_SetConfiguration                0x08007de7   Thumb Code    42  usb_core.o(.text)
+    Standard_GetInterface                    0x08007e11   Thumb Code    30  usb_core.o(.text)
+    Standard_SetInterface                    0x08007e2f   Thumb Code    60  usb_core.o(.text)
+    Standard_GetStatus                       0x08007e6b   Thumb Code   128  usb_core.o(.text)
+    Standard_ClearFeature                    0x08007eeb   Thumb Code   214  usb_core.o(.text)
+    Standard_SetEndPointFeature              0x08007fc1   Thumb Code   112  usb_core.o(.text)
+    Standard_SetDeviceFeature                0x08008031   Thumb Code    26  usb_core.o(.text)
+    Standard_GetDescriptorData               0x0800804b   Thumb Code    24  usb_core.o(.text)
+    Post0_Process                            0x08008367   Thumb Code    52  usb_core.o(.text)
+    Setup0_Process                           0x0800839b   Thumb Code    90  usb_core.o(.text)
+    SetDeviceAddress                         0x080083f5   Thumb Code    56  usb_core.o(.text)
+    In0_Process                              0x0800842d   Thumb Code    78  usb_core.o(.text)
+    Out0_Process                             0x0800847b   Thumb Code    60  usb_core.o(.text)
+    NOP_Process                              0x080084b7   Thumb Code     2  usb_core.o(.text)
+    EP1_IN_Callback                          0x08008571   Thumb Code   102  usb_endp.o(.text)
+    EP3_OUT_Callback                         0x080085d7   Thumb Code    46  usb_endp.o(.text)
+    SOF_Callback                             0x08008605   Thumb Code    30  usb_endp.o(.text)
+    USB_Init                                 0x0800863d   Thumb Code    22  usb_init.o(.text)
+    CTR_LP                                   0x08008665   Thumb Code   310  usb_int.o(.text)
+    CTR_HP                                   0x0800879b   Thumb Code    98  usb_int.o(.text)
+    USB_Istr                                 0x08008815   Thumb Code    80  usb_istr.o(.text)
+    UserToPMABufferCopy                      0x08008875   Thumb Code    34  usb_mem.o(.text)
+    PMAToUserBufferCopy                      0x08008897   Thumb Code    28  usb_mem.o(.text)
+    Virtual_Com_Port_init                    0x080088b9   Thumb Code    36  usb_prop.o(.text)
+    Virtual_Com_Port_Reset                   0x080088dd   Thumb Code   208  usb_prop.o(.text)
+    Virtual_Com_Port_SetConfiguration        0x080089ad   Thumb Code    16  usb_prop.o(.text)
+    Virtual_Com_Port_SetDeviceAddress        0x080089bd   Thumb Code     8  usb_prop.o(.text)
+    Virtual_Com_Port_Status_In               0x080089c5   Thumb Code    16  usb_prop.o(.text)
+    Virtual_Com_Port_Status_Out              0x080089d5   Thumb Code     2  usb_prop.o(.text)
+    Virtual_Com_Port_SetLineCoding           0x080089d7   Thumb Code    20  usb_prop.o(.text)
+    Virtual_Com_Port_GetLineCoding           0x080089eb   Thumb Code    20  usb_prop.o(.text)
+    Virtual_Com_Port_Data_Setup              0x080089ff   Thumb Code    76  usb_prop.o(.text)
+    Virtual_Com_Port_NoData_Setup            0x08008a4b   Thumb Code    30  usb_prop.o(.text)
+    Virtual_Com_Port_GetDeviceDescriptor     0x08008a69   Thumb Code     8  usb_prop.o(.text)
+    Virtual_Com_Port_GetConfigDescriptor     0x08008a71   Thumb Code     8  usb_prop.o(.text)
+    Virtual_Com_Port_GetStringDescriptor     0x08008a79   Thumb Code    26  usb_prop.o(.text)
+    Virtual_Com_Port_Get_Interface_Setting   0x08008a93   Thumb Code    14  usb_prop.o(.text)
+    PowerOn                                  0x08008abd   Thumb Code    28  usb_pwr.o(.text)
+    PowerOff                                 0x08008ad9   Thumb Code    20  usb_pwr.o(.text)
+    Suspend                                  0x08008aed   Thumb Code    26  usb_pwr.o(.text)
+    Resume_Init                              0x08008b07   Thumb Code    26  usb_pwr.o(.text)
+    Resume                                   0x08008b21   Thumb Code   116  usb_pwr.o(.text)
+    SetCNTR                                  0x08008ba1   Thumb Code     6  usb_regs.o(.text)
+    GetCNTR                                  0x08008ba7   Thumb Code     8  usb_regs.o(.text)
+    SetISTR                                  0x08008baf   Thumb Code     8  usb_regs.o(.text)
+    GetISTR                                  0x08008bb7   Thumb Code    10  usb_regs.o(.text)
+    GetFNR                                   0x08008bc1   Thumb Code    10  usb_regs.o(.text)
+    SetDADDR                                 0x08008bcb   Thumb Code     8  usb_regs.o(.text)
+    GetDADDR                                 0x08008bd3   Thumb Code    10  usb_regs.o(.text)
+    SetBTABLE                                0x08008bdd   Thumb Code    12  usb_regs.o(.text)
+    GetBTABLE                                0x08008be9   Thumb Code    10  usb_regs.o(.text)
+    SetENDPOINT                              0x08008bf3   Thumb Code    10  usb_regs.o(.text)
+    GetENDPOINT                              0x08008bfd   Thumb Code    12  usb_regs.o(.text)
+    SetEPType                                0x08008c09   Thumb Code    22  usb_regs.o(.text)
+    GetEPType                                0x08008c1f   Thumb Code    16  usb_regs.o(.text)
+    SetEPTxStatus                            0x08008c2f   Thumb Code    44  usb_regs.o(.text)
+    SetEPRxStatus                            0x08008c5b   Thumb Code    44  usb_regs.o(.text)
+    SetDouBleBuffEPStall                     0x08008c87   Thumb Code    40  usb_regs.o(.text)
+    GetEPTxStatus                            0x08008caf   Thumb Code    16  usb_regs.o(.text)
+    GetEPRxStatus                            0x08008cbf   Thumb Code    16  usb_regs.o(.text)
+    SetEPTxValid                             0x08008ccf   Thumb Code    30  usb_regs.o(.text)
+    SetEPRxValid                             0x08008ced   Thumb Code    30  usb_regs.o(.text)
+    SetEP_KIND                               0x08008d0b   Thumb Code    26  usb_regs.o(.text)
+    ClearEP_KIND                             0x08008d25   Thumb Code    26  usb_regs.o(.text)
+    Clear_Status_Out                         0x08008d3f   Thumb Code    26  usb_regs.o(.text)
+    Set_Status_Out                           0x08008d59   Thumb Code    26  usb_regs.o(.text)
+    SetEPDoubleBuff                          0x08008d73   Thumb Code    26  usb_regs.o(.text)
+    ClearEPDoubleBuff                        0x08008d8d   Thumb Code    26  usb_regs.o(.text)
+    GetTxStallStatus                         0x08008da7   Thumb Code    20  usb_regs.o(.text)
+    GetRxStallStatus                         0x08008dbb   Thumb Code    20  usb_regs.o(.text)
+    ClearEP_CTR_RX                           0x08008dcf   Thumb Code    20  usb_regs.o(.text)
+    ClearEP_CTR_TX                           0x08008de3   Thumb Code    20  usb_regs.o(.text)
+    ToggleDTOG_RX                            0x08008df7   Thumb Code    26  usb_regs.o(.text)
+    ToggleDTOG_TX                            0x08008e11   Thumb Code    26  usb_regs.o(.text)
+    ClearDTOG_RX                             0x08008e2b   Thumb Code    32  usb_regs.o(.text)
+    ClearDTOG_TX                             0x08008e4b   Thumb Code    32  usb_regs.o(.text)
+    SetEPAddress                             0x08008e6b   Thumb Code    28  usb_regs.o(.text)
+    GetEPAddress                             0x08008e87   Thumb Code    14  usb_regs.o(.text)
+    SetEPTxAddr                              0x08008e95   Thumb Code    24  usb_regs.o(.text)
+    SetEPRxAddr                              0x08008ead   Thumb Code    26  usb_regs.o(.text)
+    GetEPTxAddr                              0x08008ec7   Thumb Code    22  usb_regs.o(.text)
+    GetEPRxAddr                              0x08008edd   Thumb Code    24  usb_regs.o(.text)
+    SetEPTxCount                             0x08008ef5   Thumb Code    22  usb_regs.o(.text)
+    SetEPCountRxReg                          0x08008f0b   Thumb Code    38  usb_regs.o(.text)
+    SetEPRxCount                             0x08008f31   Thumb Code    58  usb_regs.o(.text)
+    GetEPTxCount                             0x08008f6b   Thumb Code    34  usb_regs.o(.text)
+    GetEPRxCount                             0x08008f8d   Thumb Code    24  usb_regs.o(.text)
+    SetEPDblBuffAddr                         0x08008fa5   Thumb Code    42  usb_regs.o(.text)
+    SetEPDblBuf0Addr                         0x08008fcf   Thumb Code    22  usb_regs.o(.text)
+    SetEPDblBuf1Addr                         0x08008fe5   Thumb Code    24  usb_regs.o(.text)
+    GetEPDblBuf0Addr                         0x08008ffd   Thumb Code    20  usb_regs.o(.text)
+    GetEPDblBuf1Addr                         0x08009011   Thumb Code    22  usb_regs.o(.text)
+    SetEPDblBuffCount                        0x08009027   Thumb Code   156  usb_regs.o(.text)
+    SetEPDblBuf0Count                        0x080090c3   Thumb Code    82  usb_regs.o(.text)
+    SetEPDblBuf1Count                        0x08009115   Thumb Code    82  usb_regs.o(.text)
+    GetEPDblBuf0Count                        0x08009167   Thumb Code    24  usb_regs.o(.text)
+    GetEPDblBuf1Count                        0x0800917f   Thumb Code    24  usb_regs.o(.text)
+    GetEPDblBufDir                           0x08009197   Thumb Code    50  usb_regs.o(.text)
+    FreeUserBuffer                           0x080091c9   Thumb Code    44  usb_regs.o(.text)
+    ToWord                                   0x080091f5   Thumb Code     6  usb_regs.o(.text)
+    ByteSwap                                 0x080091fb   Thumb Code    10  usb_regs.o(.text)
+    USB_SIL_Init                             0x0800920d   Thumb Code    24  usb_sil.o(.text)
+    USB_SIL_Write                            0x08009225   Thumb Code    38  usb_sil.o(.text)
+    USB_SIL_Read                             0x0800924b   Thumb Code    36  usb_sil.o(.text)
+    __aeabi_memcpy                           0x08009279   Thumb Code    36  memcpya.o(.text)
+    __aeabi_memcpy4                          0x08009279   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memcpy8                          0x08009279   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memset                           0x0800929d   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x0800929d   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x0800929d   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x080092ab   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x080092ab   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x080092ab   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080092af   Thumb Code    18  memseta.o(.text)
+    strlen                                   0x080092c1   Thumb Code    14  strlen.o(.text)
+    __0sscanf                                0x080092d1   Thumb Code    48  __0sscanf.o(.text)
+    _scanf_int                               0x08009309   Thumb Code   336  _scanf_int.o(.text)
+    __aeabi_fdiv                             0x08009459   Thumb Code   128  fdiv.o(.text)
+    __aeabi_dadd                             0x080094d9   Thumb Code   322  dadd.o(.text)
+    __aeabi_dsub                             0x0800961b   Thumb Code     6  dadd.o(.text)
+    __aeabi_drsub                            0x08009621   Thumb Code     6  dadd.o(.text)
+    __aeabi_dmul                             0x08009627   Thumb Code   228  dmul.o(.text)
+    __aeabi_ddiv                             0x0800970b   Thumb Code   222  ddiv.o(.text)
+    __aeabi_i2f                              0x080097e9   Thumb Code    18  fflti.o(.text)
+    __aeabi_ui2f                             0x080097fb   Thumb Code    10  ffltui.o(.text)
+    __aeabi_i2d                              0x08009805   Thumb Code    34  dflti.o(.text)
+    __aeabi_cdcmpeq                          0x08009829   Thumb Code     0  cdcmple.o(.text)
+    __aeabi_cdcmple                          0x08009829   Thumb Code    38  cdcmple.o(.text)
+    __aeabi_uldivmod                         0x08009851   Thumb Code    98  uldiv.o(.text)
+    __aeabi_llsl                             0x080098b3   Thumb Code    30  llshl.o(.text)
+    _ll_shift_l                              0x080098b3   Thumb Code     0  llshl.o(.text)
+    __aeabi_lasr                             0x080098d1   Thumb Code    36  llsshr.o(.text)
+    _ll_sshift_r                             0x080098d1   Thumb Code     0  llsshr.o(.text)
+    _chval                                   0x080098f5   Thumb Code    28  _chval.o(.text)
+    __vfscanf_char                           0x0800991d   Thumb Code    20  scanf_char.o(.text)
+    _sgetc                                   0x08009939   Thumb Code    30  _sgetc.o(.text)
+    _sbackspace                              0x08009957   Thumb Code    34  _sgetc.o(.text)
+    __I$use$fp                               0x08009979   Thumb Code     0  iusefp.o(.text)
+    _float_round                             0x08009979   Thumb Code    18  fepilogue.o(.text)
+    _float_epilogue                          0x0800998b   Thumb Code    90  fepilogue.o(.text)
+    _double_round                            0x080099e5   Thumb Code    26  depilogue.o(.text)
+    _double_epilogue                         0x080099ff   Thumb Code   164  depilogue.o(.text)
+    __scatterload                            0x08009aa5   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x08009aa5   Thumb Code     0  init.o(.text)
+    __aeabi_llsr                             0x08009ac9   Thumb Code    32  llushr.o(.text)
+    _ll_ushift_r                             0x08009ac9   Thumb Code     0  llushr.o(.text)
+    isspace                                  0x08009ae9   Thumb Code    10  isspace_c.o(.text)
+    __vfscanf                                0x08009af5   Thumb Code   806  _scanf.o(.text)
+    __ctype_lookup                           0x08009e21   Thumb Code    34  ctype_c.o(.text)
+    __decompress                             0x08009e49   Thumb Code     0  __dczerorl2.o(.text)
+    __decompress1                            0x08009e49   Thumb Code    92  __dczerorl2.o(.text)
+    __0printf$8                              0x08009ea5   Thumb Code    22  printf8.o(i.__0printf$8)
+    __1printf$8                              0x08009ea5   Thumb Code     0  printf8.o(i.__0printf$8)
+    __2printf                                0x08009ea5   Thumb Code     0  printf8.o(i.__0printf$8)
+    __0sprintf$8                             0x08009ec5   Thumb Code    34  printf8.o(i.__0sprintf$8)
+    __1sprintf$8                             0x08009ec5   Thumb Code     0  printf8.o(i.__0sprintf$8)
+    __2sprintf                               0x08009ec5   Thumb Code     0  printf8.o(i.__0sprintf$8)
+    __scatterload_copy                       0x08009eed   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08009efb   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08009efd   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    free                                     0x0800a375   Thumb Code    76  malloc.o(i.free)
+    SystemFrequency                          0x0800ac04   Data           4  system_stm32f10x.o(.constdata)
+    Virtual_Com_Port_DeviceDescriptor        0x0800b0f2   Data          18  usb_desc.o(.constdata)
+    Virtual_Com_Port_ConfigDescriptor        0x0800b104   Data          67  usb_desc.o(.constdata)
+    Virtual_Com_Port_StringLangID            0x0800b147   Data           4  usb_desc.o(.constdata)
+    Virtual_Com_Port_StringVendor            0x0800b14b   Data          38  usb_desc.o(.constdata)
+    Virtual_Com_Port_StringProduct           0x0800b171   Data          50  usb_desc.o(.constdata)
+    __ctype_categories                       0x0800b1a3   Data          64  ctype_c.o(.constdata)
+    Region$$Table$$Base                      0x0800b1e4   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x0800b204   Number         0  anon$$obj.o(Region$$Table)
+    sys_work_info                            0x20000000   Data           4  main.o(.data)
+    info_json_len                            0x2000000c   Data           4  at_cmd_handle.o(.data)
+    time_system_now_time                     0x20000024   Data           4  timer_drv.o(.data)
+    USB_Tx_State                             0x20000048   Data           1  usb_drv.o(.data)
+    USB_Rx_State                             0x20000049   Data           1  usb_drv.o(.data)
+    usb_rx_end                               0x2000004c   Data           1  usbtxrx.o(.data)
+    usb_tx_end                               0x2000004d   Data           1  usbtxrx.o(.data)
+    usb_rx_len                               0x2000004e   Data           2  usbtxrx.o(.data)
+    Data_Mul_MaxPacketSize                   0x20000050   Data           1  usb_core.o(.data)
+    StatusInfo                               0x20000052   Data           2  usb_core.o(.data)
+    Virtual_Com_Port_StringSerial            0x20000054   Data          26  usb_desc.o(.data)
+    EPindex                                  0x20000078   Data           1  usb_init.o(.data)
+    pInformation                             0x2000007c   Data           4  usb_init.o(.data)
+    pProperty                                0x20000080   Data           4  usb_init.o(.data)
+    pUser_Standard_Requests                  0x20000084   Data           4  usb_init.o(.data)
+    wInterrupt_Mask                          0x20000088   Data           2  usb_init.o(.data)
+    SaveRState                               0x2000008a   Data           2  usb_int.o(.data)
+    SaveTState                               0x2000008c   Data           2  usb_int.o(.data)
+    bIntPackSOF                              0x2000008e   Data           1  usb_istr.o(.data)
+    wIstr                                    0x20000090   Data           2  usb_istr.o(.data)
+    pEpInt_IN                                0x20000094   Data          28  usb_istr.o(.data)
+    pEpInt_OUT                               0x200000b0   Data          28  usb_istr.o(.data)
+    Request                                  0x200000cc   Data           1  usb_prop.o(.data)
+    linecoding                               0x200000d0   Data           8  usb_prop.o(.data)
+    Device_Descriptor                        0x200000d8   Data           8  usb_prop.o(.data)
+    Config_Descriptor                        0x200000e0   Data           8  usb_prop.o(.data)
+    Device_Property                          0x200000e8   Data          48  usb_prop.o(.data)
+    String_Descriptor                        0x20000118   Data          32  usb_prop.o(.data)
+    Device_Table                             0x20000138   Data           2  usb_prop.o(.data)
+    User_Standard_Requests                   0x2000013c   Data          36  usb_prop.o(.data)
+    bDeviceState                             0x20000160   Data           4  usb_pwr.o(.data)
+    ResumeS                                  0x20000164   Data           2  usb_pwr.o(.data)
+    __stdout                                 0x20000168   Data           4  stdout.o(.data)
+    __microlib_freelist                      0x2000016c   Data           4  mvars.o(.data)
+    system_run_ram                           0x20000170   Data         576  init.o(.bss)
+    burn_load_info                           0x200003b0   Data         152  init.o(.bss)
+    data_load_info                           0x20000448   Data          80  init.o(.bss)
+    g_page_data_burn                         0x20000498   Data        4096  init.o(.bss)
+    g_at_analysis                            0x20001498   Data        1032  at_cmd_handle.o(.bss)
+    info_json_buf                            0x200018a0   Data         512  at_cmd_handle.o(.bss)
+    info_json_sha256                         0x20001aa0   Data         100  at_cmd_handle.o(.bss)
+    g_isp_analysis                           0x20003058   Data         520  isp_cmd_handle.o(.bss)
+    storage_flash_w25q_buf                   0x20003260   Data        4096  burn_storage_flash_w25q.o(.bss)
+    sha256_used_buf                          0x20004260   Data         256  data_info_file.o(.bss)
+    RxTransfer                               0x20004360   Data          24  usb_drv.o(.bss)
+    TxTransfer                               0x20004378   Data          24  usb_drv.o(.bss)
+    usb_msg_tx_buff                          0x20005790   Data        5120  usb_msg.o(.bss)
+    usbBuffer                                0x20007f94   Data         128  usbtxrx.o(.bss)
+    Device_Info                              0x20008014   Data          28  usb_init.o(.bss)
+    __initial_sp                             0x20009030   Data           0  stm32f10x.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000131
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x0000b374, Max: 0x00080000, ABSOLUTE, COMPRESSED[0x0000b294])
+
+    Execution Region ER_IROM1 (Base: 0x08000000, Size: 0x0000b204, Max: 0x00080000, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x00000130   Data   RO          242    RESET               stm32f10x.o
+    0x08000130   0x00000000   Code   RO         1072  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000130   0x00000004   Code   RO         1392    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x08000134   0x00000004   Code   RO         1395    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000138   0x00000000   Code   RO         1397    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000138   0x00000000   Code   RO         1399    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000138   0x00000008   Code   RO         1400    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000140   0x00000000   Code   RO         1402    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000140   0x00000000   Code   RO         1404    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000140   0x00000004   Code   RO         1393    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x08000144   0x0000001e   Code   RO          386    .emb_text           timer_drv.o
+    0x08000162   0x00000002   PAD
+    0x08000164   0x00000020   Code   RO          484    .emb_text           core_cm3.o
+    0x08000184   0x000007c8   Code   RO            1    .text               init.o
+    0x0800094c   0x00000230   Code   RO          218    .text               main.o
+    0x08000b7c   0x00000030   Code   RO          243    .text               stm32f10x.o
+    0x08000bac   0x00000cdc   Code   RO          248    .text               at_cmd_handle.o
+    0x08001888   0x000000a8   Code   RO          273    .text               at_uart_fifo_drv.o
+    0x08001930   0x00000144   Code   RO          287    .text               inside_flash_drv.o
+    0x08001a74   0x00000058   Code   RO          300    .text               protocol_crc16.o
+    0x08001acc   0x000003a8   Code   RO          327    .text               str_handle.o
+    0x08001e74   0x000000ec   Code   RO          357    .text               gpio_drv.o
+    0x08001f60   0x00000064   Code   RO          371    .text               stm32f10x_it.o
+    0x08001fc4   0x00000188   Code   RO          387    .text               timer_drv.o
+    0x0800214c   0x0000026c   Code   RO          412    .text               uart_drv.o
+    0x080023b8   0x00000304   Code   RO          424    .text               spi_drv.o
+    0x080026bc   0x000001b8   Code   RO          440    .text               generic_key.o
+    0x08002874   0x00000418   Code   RO          456    .text               iap_dfu_guide.o
+    0x08002c8c   0x00000804   Code   RO          469    .text               iap_dfu_msg.o
+    0x08003490   0x000000e0   Code   RO          497    .text               system_stm32f10x.o
+    0x08003570   0x000000b0   Code   RO          558    .text               misc.o
+    0x08003620   0x000003d8   Code   RO          586    .text               stm32f10x_flash.o
+    0x080039f8   0x00000238   Code   RO          601    .text               stm32f10x_gpio.o
+    0x08003c30   0x000002c0   Code   RO          628    .text               stm32f10x_rcc.o
+    0x08003ef0   0x00000274   Code   RO          642    .text               stm32f10x_spi.o
+    0x08004164   0x00000918   Code   RO          654    .text               stm32f10x_tim.o
+    0x08004a7c   0x000002d8   Code   RO          667    .text               stm32f10x_usart.o
+    0x08004d54   0x00000398   Code   RO          679    .text               isp_cmd_handle.o
+    0x080050ec   0x00000450   Code   RO          699    .text               burn_storage_flash_w25q.o
+    0x0800553c   0x00000ba8   Code   RO          718    .text               data_info_file.o
+    0x080060e4   0x000004b4   Code   RO          736    .text               data_storage_flash_w25q.o
+    0x08006598   0x00000024   Code   RO          749    .text               trace_debug.o
+    0x080065bc   0x00000238   Code   RO          761    .text               usb_drv.o
+    0x080067f4   0x000014a4   Code   RO          790    .text               usb_msg.o
+    0x08007c98   0x00000130   Code   RO          810    .text               usbtxrx.o
+    0x08007dc8   0x000007a8   Code   RO          830    .text               usb_core.o
+    0x08008570   0x000000cc   Code   RO          896    .text               usb_endp.o
+    0x0800863c   0x00000028   Code   RO          909    .text               usb_init.o
+    0x08008664   0x000001b0   Code   RO          935    .text               usb_int.o
+    0x08008814   0x00000060   Code   RO          959    .text               usb_istr.o
+    0x08008874   0x00000044   Code   RO          989    .text               usb_mem.o
+    0x080088b8   0x00000204   Code   RO         1001    .text               usb_prop.o
+    0x08008abc   0x000000e4   Code   RO         1026    .text               usb_pwr.o
+    0x08008ba0   0x0000066c   Code   RO         1047    .text               usb_regs.o
+    0x0800920c   0x0000006c   Code   RO         1060    .text               usb_sil.o
+    0x08009278   0x00000024   Code   RO         1075    .text               mc_w.l(memcpya.o)
+    0x0800929c   0x00000024   Code   RO         1077    .text               mc_w.l(memseta.o)
+    0x080092c0   0x0000000e   Code   RO         1079    .text               mc_w.l(strlen.o)
+    0x080092ce   0x00000002   PAD
+    0x080092d0   0x00000038   Code   RO         1372    .text               mc_w.l(__0sscanf.o)
+    0x08009308   0x00000150   Code   RO         1374    .text               mc_w.l(_scanf_int.o)
+    0x08009458   0x00000080   Code   RO         1376    .text               mf_w.l(fdiv.o)
+    0x080094d8   0x0000014e   Code   RO         1378    .text               mf_w.l(dadd.o)
+    0x08009626   0x000000e4   Code   RO         1380    .text               mf_w.l(dmul.o)
+    0x0800970a   0x000000de   Code   RO         1382    .text               mf_w.l(ddiv.o)
+    0x080097e8   0x00000012   Code   RO         1384    .text               mf_w.l(fflti.o)
+    0x080097fa   0x0000000a   Code   RO         1386    .text               mf_w.l(ffltui.o)
+    0x08009804   0x00000022   Code   RO         1388    .text               mf_w.l(dflti.o)
+    0x08009826   0x00000002   PAD
+    0x08009828   0x00000028   Code   RO         1390    .text               mf_w.l(cdcmple.o)
+    0x08009850   0x00000062   Code   RO         1409    .text               mc_w.l(uldiv.o)
+    0x080098b2   0x0000001e   Code   RO         1411    .text               mc_w.l(llshl.o)
+    0x080098d0   0x00000024   Code   RO         1413    .text               mc_w.l(llsshr.o)
+    0x080098f4   0x0000001c   Code   RO         1417    .text               mc_w.l(_chval.o)
+    0x08009910   0x00000028   Code   RO         1419    .text               mc_w.l(scanf_char.o)
+    0x08009938   0x00000040   Code   RO         1421    .text               mc_w.l(_sgetc.o)
+    0x08009978   0x00000000   Code   RO         1423    .text               mc_w.l(iusefp.o)
+    0x08009978   0x0000006c   Code   RO         1424    .text               mf_w.l(fepilogue.o)
+    0x080099e4   0x000000be   Code   RO         1426    .text               mf_w.l(depilogue.o)
+    0x08009aa2   0x00000002   PAD
+    0x08009aa4   0x00000024   Code   RO         1432    .text               mc_w.l(init.o)
+    0x08009ac8   0x00000020   Code   RO         1434    .text               mc_w.l(llushr.o)
+    0x08009ae8   0x0000000a   Code   RO         1436    .text               mc_w.l(isspace_c.o)
+    0x08009af2   0x00000002   PAD
+    0x08009af4   0x0000032c   Code   RO         1438    .text               mc_w.l(_scanf.o)
+    0x08009e20   0x00000028   Code   RO         1440    .text               mc_w.l(ctype_c.o)
+    0x08009e48   0x0000005c   Code   RO         1451    .text               mc_w.l(__dczerorl2.o)
+    0x08009ea4   0x00000020   Code   RO         1290    i.__0printf$8       mc_w.l(printf8.o)
+    0x08009ec4   0x00000028   Code   RO         1292    i.__0sprintf$8      mc_w.l(printf8.o)
+    0x08009eec   0x0000000e   Code   RO         1445    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08009efa   0x00000002   Code   RO         1446    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08009efc   0x0000000e   Code   RO         1447    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08009f0a   0x00000002   PAD
+    0x08009f0c   0x00000408   Code   RO         1297    i._printf_core      mc_w.l(printf8.o)
+    0x0800a314   0x00000026   Code   RO         1298    i._printf_post_padding  mc_w.l(printf8.o)
+    0x0800a33a   0x00000030   Code   RO         1299    i._printf_pre_padding  mc_w.l(printf8.o)
+    0x0800a36a   0x0000000a   Code   RO         1301    i._sputc            mc_w.l(printf8.o)
+    0x0800a374   0x00000050   Code   RO         1344    i.free              mc_w.l(malloc.o)
+    0x0800a3c4   0x00000178   Data   RO          250    .constdata          at_cmd_handle.o
+    0x0800a53c   0x0000009b   Data   RO          288    .constdata          inside_flash_drv.o
+    0x0800a5d7   0x00000001   PAD
+    0x0800a5d8   0x00000400   Data   RO          301    .constdata          protocol_crc16.o
+    0x0800a9d8   0x00000070   Data   RO          358    .constdata          gpio_drv.o
+    0x0800aa48   0x0000009a   Data   RO          457    .constdata          iap_dfu_guide.o
+    0x0800aae2   0x00000002   PAD
+    0x0800aae4   0x00000120   Data   RO          471    .constdata          iap_dfu_msg.o
+    0x0800ac04   0x00000004   Data   RO          498    .constdata          system_stm32f10x.o
+    0x0800ac08   0x0000005b   Data   RO          681    .constdata          isp_cmd_handle.o
+    0x0800ac63   0x00000001   PAD
+    0x0800ac64   0x000003f7   Data   RO          721    .constdata          data_info_file.o
+    0x0800b05b   0x00000001   PAD
+    0x0800b05c   0x0000000c   Data   RO          764    .constdata          usb_drv.o
+    0x0800b068   0x0000008a   Data   RO          792    .constdata          usb_msg.o
+    0x0800b0f2   0x00000012   Data   RO          879    .constdata          usb_desc.o
+    0x0800b104   0x00000043   Data   RO          880    .constdata          usb_desc.o
+    0x0800b147   0x00000004   Data   RO          881    .constdata          usb_desc.o
+    0x0800b14b   0x00000026   Data   RO          882    .constdata          usb_desc.o
+    0x0800b171   0x00000032   Data   RO          883    .constdata          usb_desc.o
+    0x0800b1a3   0x00000040   Data   RO         1441    .constdata          mc_w.l(ctype_c.o)
+    0x0800b1e3   0x00000001   PAD
+    0x0800b1e4   0x00000020   Data   RO         1443    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Base: 0x20000000, Size: 0x00009030, Max: 0x00010000, ABSOLUTE, COMPRESSED[0x00000090])
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00000004   Data   RW          219    .data               main.o
+    0x20000004   0x00000014   Data   RW          251    .data               at_cmd_handle.o
+    0x20000018   0x00000001   Data   RW          359    .data               gpio_drv.o
+    0x20000019   0x00000003   PAD
+    0x2000001c   0x0000000c   Data   RW          388    .data               timer_drv.o
+    0x20000028   0x00000006   Data   RW          442    .data               generic_key.o
+    0x2000002e   0x00000014   Data   RW          629    .data               stm32f10x_rcc.o
+    0x20000042   0x00000002   PAD
+    0x20000044   0x00000004   Data   RW          722    .data               data_info_file.o
+    0x20000048   0x00000002   Data   RW          768    .data               usb_drv.o
+    0x2000004a   0x00000001   Data   RW          793    .data               usb_msg.o
+    0x2000004b   0x00000001   PAD
+    0x2000004c   0x00000004   Data   RW          813    .data               usbtxrx.o
+    0x20000050   0x00000004   Data   RW          831    .data               usb_core.o
+    0x20000054   0x0000001a   Data   RW          884    .data               usb_desc.o
+    0x2000006e   0x00000002   PAD
+    0x20000070   0x00000008   Data   RW          897    .data               usb_endp.o
+    0x20000078   0x00000001   Data   RW          911    .data               usb_init.o
+    0x20000079   0x00000003   PAD
+    0x2000007c   0x0000000c   Data   RW          912    .data               usb_init.o
+    0x20000088   0x00000002   Data   RW          914    .data               usb_init.o
+    0x2000008a   0x00000004   Data   RW          936    .data               usb_int.o
+    0x2000008e   0x00000004   Data   RW          960    .data               usb_istr.o
+    0x20000092   0x00000002   PAD
+    0x20000094   0x0000001c   Data   RW          961    .data               usb_istr.o
+    0x200000b0   0x0000001c   Data   RW          962    .data               usb_istr.o
+    0x200000cc   0x0000006c   Data   RW         1002    .data               usb_prop.o
+    0x20000138   0x00000002   Data   RW         1003    .data               usb_prop.o
+    0x2000013a   0x00000002   PAD
+    0x2000013c   0x00000024   Data   RW         1004    .data               usb_prop.o
+    0x20000160   0x00000004   Data   RW         1027    .data               usb_pwr.o
+    0x20000164   0x00000002   Data   RW         1029    .data               usb_pwr.o
+    0x20000166   0x00000002   PAD
+    0x20000168   0x00000004   Data   RW         1406    .data               mc_w.l(stdout.o)
+    0x2000016c   0x00000004   Data   RW         1415    .data               mc_w.l(mvars.o)
+    0x20000170   0x00000328   Zero   RW            2    .bss                init.o
+    0x20000498   0x00001000   Zero   RW            3    .bss                init.o
+    0x20001498   0x0000066c   Zero   RW          249    .bss                at_cmd_handle.o
+    0x20001b04   0x00001410   Zero   RW          274    .bss                at_uart_fifo_drv.o
+    0x20002f14   0x00000026   Zero   RW          441    .bss                generic_key.o
+    0x20002f3a   0x00000002   PAD
+    0x20002f3c   0x0000011c   Zero   RW          470    .bss                iap_dfu_msg.o
+    0x20003058   0x00000208   Zero   RW          680    .bss                isp_cmd_handle.o
+    0x20003260   0x00001000   Zero   RW          700    .bss                burn_storage_flash_w25q.o
+    0x20004260   0x00000100   Zero   RW          719    .bss                data_info_file.o
+    0x20004360   0x00000030   Zero   RW          763    .bss                usb_drv.o
+    0x20004390   0x00003c04   Zero   RW          791    .bss                usb_msg.o
+    0x20007f94   0x00000080   Zero   RW          811    .bss                usbtxrx.o
+    0x20008014   0x0000001c   Zero   RW          910    .bss                usb_init.o
+    0x20008030   0x00001000   Zero   RW          240    STACK               stm32f10x.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+      3292        958        376         20       1644       9531   at_cmd_handle.o
+       168          6          0          0       5136       2122   at_uart_fifo_drv.o
+      1104        188          0          0       4096       5724   burn_storage_flash_w25q.o
+        32          0          0          0          0       3312   core_cm3.o
+      2984        846       1015          4        256       5587   data_info_file.o
+      1204        172          0          0          0       5451   data_storage_flash_w25q.o
+       440         86          0          6         38       3095   generic_key.o
+       236         30        112          1          0       1122   gpio_drv.o
+      1048        574        154          0          0       3310   iap_dfu_guide.o
+      2052        992        288          0        284       4468   iap_dfu_msg.o
+      1992       1160          0          0       4904     279176   init.o
+       324         98        155          0          0       2007   inside_flash_drv.o
+       920        412         91          0        520       3919   isp_cmd_handle.o
+       560        372          0          4          0       1706   main.o
+       176         18          0          0          0       1709   misc.o
+        88         10       1024          0          0       1827   protocol_crc16.o
+       772         12          0          0          0       4284   spi_drv.o
+        48         12        304          0       4096        816   stm32f10x.o
+       984         18          0          0          0      12702   stm32f10x_flash.o
+       568         16          0          0          0       4591   stm32f10x_gpio.o
+       100         10          0          0          0       2865   stm32f10x_it.o
+       704         38          0         20          0       8104   stm32f10x_rcc.o
+       628          4          0          0          0       5602   stm32f10x_spi.o
+      2328         18          0          0          0      19978   stm32f10x_tim.o
+       728         12          0          0          0       6783   stm32f10x_usart.o
+       936          8          0          0          0       5828   str_handle.o
+       224         16          4          0          0     253833   system_stm32f10x.o
+       422        124          0         12          0       7599   timer_drv.o
+        36          6          0          0          0        624   trace_debug.o
+       620         26          0          0          0       2715   uart_drv.o
+      1960         84          0          4          0      18881   usb_core.o
+         0          0        177         26          0        995   usb_desc.o
+       568         88         12          2         48       6379   usb_drv.o
+       204         26          0          8          0       1696   usb_endp.o
+        40         18          0         15         28       3870   usb_init.o
+       432         24          0          4          0       1647   usb_int.o
+        96         16          0         60          0       1204   usb_istr.o
+        68          6          0          0          0       1094   usb_mem.o
+      5284       1844        138          1      15364      13945   usb_msg.o
+       516         28          0        146          0       7475   usb_prop.o
+       228         18          0          6          0       2495   usb_pwr.o
+      1644         16          0          0          0       9315   usb_regs.o
+       108         10          0          0          0       1210   usb_sil.o
+       304         12          0          4        128       2917   usbtxrx.o
+
+    ----------------------------------------------------------------------
+     37172       8432       3887        360      36544     743513   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+         2          0          5         17          2          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+        56          8          0          0          0         84   __0sscanf.o
+        92          0          0          0          0          0   __dczerorl2.o
+        28          0          0          0          0         68   _chval.o
+       812          6          0          0          0        112   _scanf.o
+       336          0          0          0          0         96   _scanf_int.o
+        64          0          0          0          0         84   _sgetc.o
+        40          6         64          0          0         68   ctype_c.o
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+        10          0          0          0          0         68   isspace_c.o
+         0          0          0          0          0          0   iusefp.o
+        30          0          0          0          0         68   llshl.o
+        36          0          0          0          0         68   llsshr.o
+        32          0          0          0          0         68   llushr.o
+        80          4          0          0          0         76   malloc.o
+        36          0          0          0          0         68   memcpya.o
+        36          0          0          0          0        108   memseta.o
+         0          0          0          4          0          0   mvars.o
+      1200         60          0          0          0        504   printf8.o
+        40          8          0          0          0         84   scanf_char.o
+         0          0          0          4          0          0   stdout.o
+        14          0          0          0          0         68   strlen.o
+        98          0          0          0          0         92   uldiv.o
+        40          2          0          0          0         68   cdcmple.o
+       334          0          0          0          0        148   dadd.o
+       222          0          0          0          0        100   ddiv.o
+       190          0          0          0          0        176   depilogue.o
+        34          0          0          0          0         76   dflti.o
+       228          0          0          0          0         96   dmul.o
+       128          0          0          0          0         88   fdiv.o
+       108          0          0          0          0        168   fepilogue.o
+        18          0          0          0          0         68   fflti.o
+        10          0          0          0          0         68   ffltui.o
+
+    ----------------------------------------------------------------------
+      4448        110         65          8          0       2908   Library Totals
+        10          0          1          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      3126        108         64          8          0       1852   mc_w.l
+      1312          2          0          0          0       1056   mf_w.l
+
+    ----------------------------------------------------------------------
+      4448        110         65          8          0       2908   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     41620       8542       3952        368      36544     739661   Grand Totals
+     41620       8542       3952        144      36544     739661   ELF Image Totals (compressed)
+     41620       8542       3952        144          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                45572 (  44.50kB)
+    Total RW  Size (RW Data + ZI Data)             36912 (  36.05kB)
+    Total ROM Size (Code + RO Data + RW Data)      45716 (  44.64kB)
+
+==============================================================================
+

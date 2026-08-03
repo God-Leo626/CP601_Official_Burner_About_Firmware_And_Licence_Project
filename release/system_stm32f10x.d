@@ -1,0 +1,17 @@
+..\release\system_stm32f10x.o: ..\source\lib\CMSIS\Core\CM3\system_stm32f10x.c
+..\release\system_stm32f10x.o: ..\source\lib\CMSIS\Core\CM3\stm32f10x.h
+..\release\system_stm32f10x.o: ..\source\lib\CMSIS\Core\CM3\core_cm3.h
+..\release\system_stm32f10x.o: C:\APP\keil\ARM\ARMCC\bin\..\include\stdint.h
+..\release\system_stm32f10x.o: ..\source\lib\CMSIS\Core\CM3\system_stm32f10x.h
+..\release\system_stm32f10x.o: ..\source\drv\stm32f10x_conf.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_adc.h
+..\release\system_stm32f10x.o: ..\source\lib\CMSIS\Core\CM3\stm32f10x.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_dma.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_exti.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_fsmc.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_gpio.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_rcc.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_spi.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_tim.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\stm32f10x_usart.h
+..\release\system_stm32f10x.o: ..\source\lib\STM32F10x_StdPeriph_Driver\inc\misc.h

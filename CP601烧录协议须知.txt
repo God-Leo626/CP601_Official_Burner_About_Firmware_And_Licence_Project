@@ -1,0 +1,17 @@
+1.在发送烧录指令后必须在一段时间内接着发送数据，时间限制大概100ms内，手动难以实现烧录过程，但可用单片机去实现。
+
+2.发送烧录指令后的数据内容最大为4KB数据（4096个十六进制数据）。
+
+3.烧录指令：cpbin   index   flash_addr   size   run_addr
+其中cpbin是固定开头；
+index是序号，为十六进制格式，每发一条烧录指令，index都需要递增，如0xc0-->0xc1-->0xc2；
+size是发送烧录指令后紧接着发的数据包大小，数据包大小为十六进制格式，如0x1000（4096个数据）、0x800（2048个数据）、0x400（1024个数据）；
+hexo文件第一部分地址为0x8020和0x8030，第二部分为OTP烧录数据，OTP程序烧录范围为0x1fff8100 - 0x1fffbfff，第三部分为滚码，滚码Mac烧录地址为1fff80c0；
+flash_addr由 hexo里面的每一段的 bin 文件的起始地址决定；
+run_addr不需要填写，可以填入flash_addr。
+
+4.滚码Mac烧录指令为：writeFlash_Addr   Value
+其中write是固定开头；
+Flash_Addr是要写入的 Flash 地址；
+Value是要写入上述地址的值；
+write和Flash_Addr要紧挨着。

@@ -1,0 +1,15 @@
+常规版本：
+project_firmware_burn - v9.0.7
+目前烧录厂CP601烧录的版本
+
+————————————————
+
+特殊版本：
+project_firmware_burn - v9.0.8
+CP601烧录05.01.04.0392固件的版本
+
+project_firmware_burn - v9.0.5
+CP601烧录05.01.04.0299固件的版本
+
+project_firmware_burn - v9.0.4
+CP601烧录05.01.04.0240固件的版本
